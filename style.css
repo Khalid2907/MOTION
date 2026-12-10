@@ -2442,3 +2442,488 @@ button {
 
 }
 
+/* ==========================================================================
+   TABLET RESPONSIVE (<= 1024px)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+
+    .navbar {
+
+        padding: 1.25rem 2.5rem;
+
+    }
+
+    .nav-links {
+
+        display: none;
+
+    }
+
+    .nav-links.is-open {
+
+        left: 2.5rem;
+        right: 2.5rem;
+
+    }
+
+    .nav-menu-toggle {
+
+        display: inline-flex;
+
+    }
+
+    .hero {
+
+        padding: 2rem 2.5rem 2rem;
+
+    }
+
+    .hero-content {
+
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+
+    }
+
+    .hero-text-container {
+
+        max-width: 34rem;
+
+    }
+
+    .hero-img {
+
+        aspect-ratio: 688 / 460;
+
+    }
+
+    .approach {
+
+        padding: 5rem 2.5rem 3.75rem;
+
+    }
+
+    .approach-content {
+
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+        gap: 2rem;
+
+    }
+
+    .approach-img {
+
+        aspect-ratio: 320 / 410;
+
+    }
+
+    .what-we-do {
+
+        padding: 3.75rem 2.5rem 5rem;
+
+    }
+
+    .what-we-do-container {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 1.5rem;
+        row-gap: 2.5rem;
+
+    }
+
+    .what-we-do-card--featured {
+
+        grid-column: span 1;
+
+    }
+
+    .what-we-do-card--featured .what-we-do-card-img,
+    .what-we-do-card-img {
+
+        aspect-ratio: 332 / 230;
+
+    }
+
+    .what-we-do-card--featured .what-we-do-card-title {
+
+        font-size: 1.5625rem;
+
+    }
+
+    .how-it-works {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .how-it-works-container {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2.25rem 1.75rem;
+
+    }
+
+    .the-difference {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .the-difference-card {
+
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 2rem;
+
+    }
+
+    .the-difference-card-img {
+
+        aspect-ratio: 332 / 390;
+
+    }
+
+    .team {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .team-cards {
+
+        gap: 1.25rem;
+
+    }
+
+    .our-space {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .our-space-cards {
+
+        column-gap: 1.25rem;
+        row-gap: 1.75rem;
+
+    }
+
+    .our-space-card {
+
+        grid-column: span 5;
+
+    }
+
+    .our-space-card--wide {
+
+        grid-column: span 7;
+
+    }
+
+    .our-space-card-img-wrapper {
+
+        height: 14.5rem;
+
+    }
+
+    .progress-and-results {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .progress-and-results-cards {
+
+        grid-template-columns: 1fr;
+        gap: 3rem;
+
+    }
+
+    .progress-and-results-card-img {
+
+        aspect-ratio: 688 / 360;
+
+    }
+
+    .real-connections {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .real-connections-cards {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .appointments {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .appointments-container {
+
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 2.25rem;
+
+    }
+
+    .good-to-know {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .location-and-contact {
+
+        padding: 5rem 2.5rem;
+
+    }
+
+    .location-and-contact-container {
+
+        grid-template-columns: minmax(0, 1fr) minmax(0, 21rem);
+        gap: 2rem;
+
+    }
+
+    .site-footer {
+
+        padding: 4.5rem 2.5rem 3rem;
+
+    }
+
+    .footer-columns {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2.25rem 2rem;
+
+    }
+
+}
+
+/* ==========================================================================
+   MOBILE RESPONSIVE (<= 640px)
+   ========================================================================== */
+
+@media (max-width: 640px) {
+
+    .navbar {
+
+        padding: 1.125rem 1.5rem;
+
+    }
+
+    .nav-btn {
+
+        display: none;
+
+    }
+
+    .nav-links.is-open {
+
+        left: 1.5rem;
+        right: 1.5rem;
+
+    }
+
+    .hero {
+
+        padding: 1.5rem 1.5rem 1.75rem;
+
+    }
+
+    .hero-title {
+
+        font-size: clamp(3.5rem, 15.5vw, 4.5rem);
+
+    }
+
+    .hero-img {
+
+        aspect-ratio: 342 / 330;
+
+    }
+
+    .approach {
+
+        padding: 4rem 1.5rem 3rem;
+
+    }
+
+    .approach-content {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .approach-img {
+
+        aspect-ratio: 342 / 290;
+
+    }
+
+    .what-we-do {
+
+        padding: 3rem 1.5rem 4rem;
+
+    }
+
+    .what-we-do-container {
+
+        grid-template-columns: 1fr;
+        row-gap: 2.5rem;
+
+    }
+
+    .how-it-works {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .how-it-works-container {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .the-difference {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .the-difference-card {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .the-difference-card-img {
+
+        aspect-ratio: 342 / 245;
+
+    }
+
+    .team {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .team-cards {
+
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+
+    }
+
+    .our-space {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .our-space-cards {
+
+        grid-template-columns: 1fr;
+        row-gap: 1.75rem;
+
+    }
+
+    .our-space-card,
+    .our-space-card--wide {
+
+        grid-column: span 1;
+
+    }
+
+    .our-space-card-img-wrapper {
+
+        height: auto;
+        aspect-ratio: 342 / 228;
+
+    }
+
+    .progress-and-results {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .progress-and-results-card-img {
+
+        aspect-ratio: 342 / 210;
+
+    }
+
+    .real-connections {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .appointments {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .appointments-container {
+
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+
+    }
+
+    .appointments-form-wrapper {
+
+        padding-top: 0;
+
+    }
+
+    .good-to-know {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .location-and-contact {
+
+        padding: 4rem 1.5rem;
+
+    }
+
+    .location-and-contact-container {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .site-footer {
+
+        padding: 4rem 1.5rem 2.5rem;
+
+    }
+
+    .footer-columns {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .footer-bottom-content {
+
+        row-gap: 0.625rem;
+
+    }
+
+}
