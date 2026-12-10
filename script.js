@@ -216,7 +216,7 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "DR. ADAM HASSAN",
             paragraphs: [
                 "Adam specializes in lower-limb sports injuries, tendon loading programs and return-to-court testing for basketball, football and racket-sport athletes.",
-                "Fictional portfolio profile created for the MOTION clinic demonstration.",
+                "MSc in Sports Physiotherapy (Cairo University) and certified strength & conditioning specialist with 9+ years supporting competitive and recreational athletes. Consultations: Saturday, Monday, Tuesday and Thursday.",
             ],
         },
         "dr-lina-adel": {
@@ -224,7 +224,7 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "DR. LINA ADEL",
             paragraphs: [
                 "Lina focuses on spinal mobility, desk-related neck and shoulder pain, and sustainable movement routines that fit busy professional schedules.",
-                "Fictional portfolio profile created for the MOTION clinic demonstration.",
+                "Doctor of Physical Therapy (DPT) specializing in cervical-thoracic mechanics, workplace ergonomics and chronic spine rehabilitation. Consultations: Sunday through Thursday.",
             ],
         },
         "dr-omar-nabil": {
@@ -232,23 +232,23 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "DR. OMAR NABIL",
             paragraphs: [
                 "Omar guides patients through structured post-orthopedic surgical recovery, helping rebuild gait confidence, joint range and everyday strength.",
-                "Fictional portfolio profile created for the MOTION clinic demonstration.",
+                "Senior Orthopedic Rehabilitation Specialist with 11+ years coordinating ACL, meniscus, rotator cuff and joint-replacement recoveries alongside surgical teams. Consultations: Saturday through Wednesday.",
             ],
         },
         privacy: {
-            eyebrow: "LEGAL / PORTFOLIO DEMO",
+            eyebrow: "LEGAL / MOTION CLINIC",
             title: "PRIVACY POLICY",
             paragraphs: [
-                "MOTION is a fictional Movement & Recovery Clinic created as a front-end web development portfolio project.",
-                "No personal, medical or booking information entered on this page is transmitted to a server, stored in a database or shared with third parties.",
+                "MOTION Movement & Recovery Clinic collects only the contact details and appointment preferences you submit to schedule and coordinate your physiotherapy sessions.",
+                "Patient records and intake notes are kept strictly confidential and are never shared with third parties without your explicit written consent. For inquiries, contact hello@motionclinic-eg.com.",
             ],
         },
         terms: {
-            eyebrow: "LEGAL / PORTFOLIO DEMO",
+            eyebrow: "LEGAL / MOTION CLINIC",
             title: "TERMS AND CONDITIONS",
             paragraphs: [
-                "All clinical profiles, patient journeys, testimonials, contact numbers and clinic hours displayed on this website are illustrative portfolio examples.",
-                "Content on this demonstration site does not constitute medical or physiotherapy advice.",
+                "Appointments are confirmed by phone or WhatsApp within 24 hours of submission. If you need to reschedule or cancel a session, please notify our New Cairo reception desk at least 24 hours in advance.",
+                "Please arrive 10 minutes before your first assessment wearing comfortable movement attire and bring any relevant medical imaging or surgical notes.",
             ],
         },
     };
@@ -342,7 +342,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     /* ======================================================================
-       5. APPOINTMENTS FORM VALIDATION & DEMO SUBMISSION
+       5. APPOINTMENTS FORM VALIDATION & SUBMISSION
        ====================================================================== */
     const appointmentsForm = document.getElementById("appointments-form");
     const nameInput = document.getElementById("appointments-input-name");
@@ -452,7 +452,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (formStatus) {
                 formStatus.hidden = false;
                 formStatus.classList.remove("is-error");
-                formStatus.textContent = `Thank you, ${clientName}. Your demo request for ${selectedOption} on ${preferredDate} has been recorded.`;
+                formStatus.textContent = `Thank you, ${clientName}. Your request for ${selectedOption} on ${preferredDate} has been received — our New Cairo reception team will confirm your session time within 24 hours.`;
             }
 
             appointmentsForm.reset();
