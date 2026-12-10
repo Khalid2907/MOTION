@@ -240,7 +240,7 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "PRIVACY POLICY",
             paragraphs: [
                 "MOTION Movement & Recovery Clinic collects only the contact details and appointment preferences you submit to schedule and coordinate your physiotherapy sessions.",
-                "Patient records and intake notes are kept strictly confidential and are never shared with third parties without your explicit written consent. For inquiries, contact hello@motionclinic-eg.com.",
+                "Patient records and intake notes are kept strictly confidential and are never shared with third parties without your explicit written consent. For inquiries, contact hello@motion.example.",
             ],
         },
         terms: {
