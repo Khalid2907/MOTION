@@ -498,3 +498,549 @@ button {
 
 }
 
+/* ==========================================================================
+   MAIN & SHARED SECTION RHYTHM
+   ========================================================================== */
+
+.site-main {
+
+    width: 100%;
+
+}
+
+/* ==========================================================================
+   01 / THE MOTION APPROACH
+   ========================================================================== */
+
+.approach {
+
+    width: 100%;
+    background-color: var(--color-warm-off-white);
+    color: var(--color-dark-charcoal);
+    padding: 6.5rem max(clamp(1.5rem, 4.44vw, 4rem), calc((100% - 82rem) / 2)) 4.5rem;
+
+}
+
+.approach-container {
+
+    width: 100%;
+
+}
+
+.approach-header {
+
+    max-width: 56rem;
+    margin-bottom: 3.25rem;
+
+}
+
+.approach-eyebrow {
+
+    font-family: var(--font-primary);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+    margin-bottom: 1.125rem;
+
+}
+
+.approach-title {
+
+    font-family: var(--font-secondary);
+    font-size: clamp(2.75rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 0.95;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+
+}
+
+.approach-content {
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(2rem, 4.5vw, 4.5rem);
+
+}
+
+.approach-img-wrapper {
+
+    width: 100%;
+    overflow: clip;
+
+}
+
+.approach-img {
+
+    width: 100%;
+    aspect-ratio: 640 / 435;
+    object-fit: cover;
+
+}
+
+.approach-text {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.approach-lead {
+
+    font-family: var(--font-primary);
+    font-size: 1.1875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-dark-charcoal);
+    margin-bottom: 2rem;
+
+}
+
+.approach-steps {
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.375rem;
+
+}
+
+.approach-step {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.approach-step-rule {
+
+    width: 100%;
+    height: 1px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+
+}
+
+.approach-step-label {
+
+    font-family: var(--font-primary);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+    margin-bottom: 0.4375rem;
+
+}
+
+.approach-step-description {
+
+    font-family: var(--font-primary);
+    font-size: 0.9375rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: rgba(23, 26, 31, 0.8);
+
+}
+
+/* ==========================================================================
+   02 / WHAT WE DO
+   ========================================================================== */
+
+.what-we-do {
+
+    width: 100%;
+    background-color: var(--color-warm-off-white);
+    color: var(--color-dark-charcoal);
+    padding: 4.5rem max(clamp(1.5rem, 4.44vw, 4rem), calc((100% - 82rem) / 2)) 6.5rem;
+
+}
+
+.what-we-do-header {
+
+    margin-bottom: 3rem;
+
+}
+
+.what-we-do-eyebrow {
+
+    font-family: var(--font-primary);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+    margin-bottom: 1.125rem;
+
+}
+
+.what-we-do-title {
+
+    font-family: var(--font-secondary);
+    font-size: clamp(2.75rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 0.95;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+
+}
+
+.what-we-do-container {
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 1.75rem;
+    row-gap: 3rem;
+
+}
+
+.what-we-do-card {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.what-we-do-card--featured {
+
+    grid-column: span 2;
+
+}
+
+.what-we-do-card-img-wrapper {
+
+    width: 100%;
+    overflow: clip;
+    margin-bottom: 1.125rem;
+
+}
+
+.what-we-do-card-img {
+
+    width: 100%;
+    aspect-ratio: 304 / 215;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+
+}
+
+.what-we-do-card--featured .what-we-do-card-img {
+
+    aspect-ratio: 640 / 380;
+
+}
+
+.what-we-do-card:hover .what-we-do-card-img {
+
+    transform: scale(1.02);
+
+}
+
+.what-we-do-card-text {
+
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.125rem;
+
+}
+
+.what-we-do-card-category {
+
+    font-family: var(--font-primary);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+    margin-bottom: 0.625rem;
+
+}
+
+.what-we-do-card-title {
+
+    font-family: var(--font-secondary);
+    font-size: 1.5625rem;
+    font-weight: 700;
+    line-height: 1;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+    margin-bottom: 0.625rem;
+
+}
+
+.what-we-do-card--featured .what-we-do-card-title {
+
+    font-size: clamp(1.75rem, 2.25vw, 2.125rem);
+
+}
+
+.what-we-do-card-description {
+
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: rgba(23, 26, 31, 0.78);
+
+}
+
+.what-we-do-card-footer {
+
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.875rem;
+
+}
+
+.what-we-do-card-btn {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-family: var(--font-primary);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+    transition: opacity 0.2s ease;
+
+}
+
+.what-we-do-card-btn:hover {
+
+    opacity: 0.65;
+
+}
+
+.what-we-do-card-rule {
+
+    width: 100%;
+    height: 1px;
+    object-fit: cover;
+
+}
+
+/* ==========================================================================
+   03 / HOW IT WORKS
+   ========================================================================== */
+
+.how-it-works {
+
+    width: 100%;
+    background-color: var(--color-dark-charcoal);
+    color: var(--color-white);
+    padding: 6rem max(clamp(1.5rem, 4.44vw, 4rem), calc((100% - 82rem) / 2));
+
+}
+
+.how-it-works-header {
+
+    margin-bottom: 3.25rem;
+
+}
+
+.how-it-works-eyebrow {
+
+    font-family: var(--font-primary);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-lime-green);
+    margin-bottom: 1.125rem;
+
+}
+
+.how-it-works-title {
+
+    font-family: var(--font-secondary);
+    font-size: clamp(2.75rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 0.95;
+    text-transform: uppercase;
+    color: var(--color-white);
+
+}
+
+.how-it-works-container {
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+
+}
+
+.how-it-works-card {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.how-it-works-card-rule {
+
+    width: 100%;
+    height: 1px;
+    object-fit: cover;
+    opacity: 0.45;
+    margin-bottom: 1.5rem;
+
+}
+
+.how-it-works-card-text {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.how-it-works-card-number {
+
+    font-family: var(--font-secondary);
+    font-size: 3.75rem;
+    font-weight: 700;
+    line-height: 0.95;
+    color: var(--color-lime-green);
+    margin-bottom: 0.875rem;
+
+}
+
+.how-it-works-card-title {
+
+    font-family: var(--font-secondary);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: var(--color-white);
+    margin-bottom: 0.625rem;
+
+}
+
+.how-it-works-card-description {
+
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: rgba(242, 240, 233, 0.76);
+
+}
+
+/* ==========================================================================
+   04 / THE DIFFERENCE
+   ========================================================================== */
+
+.the-difference {
+
+    width: 100%;
+    background-color: var(--color-lime-green);
+    color: var(--color-dark-charcoal);
+    padding: 6rem max(clamp(1.5rem, 4.44vw, 4rem), calc((100% - 82rem) / 2));
+
+}
+
+.the-difference-header {
+
+    margin-bottom: 1.75rem;
+
+}
+
+.the-difference-eyebrow {
+
+    font-family: var(--font-primary);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+
+}
+
+.the-difference-container {
+
+    width: 100%;
+
+}
+
+.the-difference-card {
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+    align-items: center;
+    gap: clamp(2.25rem, 4.5vw, 4.5rem);
+
+}
+
+.the-difference-card-text {
+
+    display: flex;
+    flex-direction: column;
+    max-width: 36rem;
+
+}
+
+.the-difference-title {
+
+    font-family: var(--font-secondary);
+    font-size: clamp(2.75rem, 4.75vw, 4.25rem);
+    font-weight: 700;
+    line-height: 0.95;
+    text-transform: uppercase;
+    color: var(--color-dark-charcoal);
+    margin-bottom: 1.5rem;
+
+}
+
+.the-difference-description {
+
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: rgba(23, 26, 31, 0.88);
+    margin-bottom: 1.75rem;
+
+}
+
+.the-difference-rule {
+
+    width: 100%;
+    height: 1px;
+    object-fit: cover;
+    filter: brightness(0);
+    opacity: 0.25;
+    margin-bottom: 1.5rem;
+
+}
+
+.the-difference-summary {
+
+    font-family: var(--font-primary);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.55;
+    color: var(--color-dark-charcoal);
+
+}
+
+.the-difference-card-img-wrapper {
+
+    width: 100%;
+    overflow: clip;
+
+}
+
+.the-difference-card-img {
+
+    width: 100%;
+    aspect-ratio: 640 / 435;
+    object-fit: cover;
+
+}
+
