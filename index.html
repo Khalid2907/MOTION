@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MOTION — Movement &amp; Recovery Clinic</title>
+        <script src="i18n.js"></script>
+        <script defer src="locales/en.js"></script>
+        <script defer src="locales/ar.js"></script>
+        <title data-i18n="title">MOTION — Movement &amp; Recovery Clinic</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -15,7 +18,7 @@
 
         <header class="site-header" id="site-header">
 
-            <nav class="navbar" id="navbar" aria-label="Primary navigation">
+            <nav class="navbar" id="navbar" aria-label="Primary navigation" data-i18n-aria-label="navbar.aria-label">
                 <div class="nav-logo" id="nav-logo">
                     <a class="nav-logo-link" id="nav-logo-link" href="#hero">
                         <img class="nav-logo-img" id="nav-logo-img" src="assets/logo/MOTION.svg" alt="MOTION">
@@ -23,27 +26,32 @@
                 </div>
 
                 <div class="nav-links" id="nav-links">
-                    <a class="nav-link is-active" id="nav-link-1" href="#hero">
+                    <a class="nav-link is-active" id="nav-link-1" href="#hero" data-i18n="navigation.home">
                         Home
                     </a>
-                    <a class="nav-link" id="nav-link-2" href="#the-difference">
+                    <a class="nav-link" id="nav-link-2" href="#the-difference" data-i18n="navigation.about">
                         About
                     </a>
-                    <a class="nav-link" id="nav-link-3" href="#what-we-do">
+                    <a class="nav-link" id="nav-link-3" href="#what-we-do" data-i18n="navigation.services">
                         Services
                     </a>
-                    <a class="nav-link" id="nav-link-4" href="#approach">
+                    <a class="nav-link" id="nav-link-4" href="#approach" data-i18n="navigation.approach">
                         Our Approach
                     </a>
-                    <a class="nav-link" id="nav-link-5" href="#team">
+                    <a class="nav-link" id="nav-link-5" href="#team" data-i18n="navigation.team">
                         The Team
                     </a>
-                    <a class="nav-link" id="nav-link-6" href="#location-and-contact">
+                    <a class="nav-link" id="nav-link-6" href="#location-and-contact" data-i18n="navigation.contact">
                         Contact
                     </a>
                 </div>
 
-                <a class="nav-btn" id="nav-btn" href="#appointments">
+                <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language.label" dir="ltr" hidden>
+                    <button type="button" lang="en" aria-label="English" data-language="en" aria-pressed="true">EN</button>
+                    <button type="button" lang="ar" aria-label="العربية" data-language="ar" aria-pressed="false">AR</button>
+                </div>
+
+                <a class="nav-btn" id="nav-btn" href="#appointments" data-i18n="nav-btn">
                     Book A Session ↗
                 </a>
 
@@ -54,8 +62,9 @@
                     aria-expanded="false"
                     aria-controls="nav-links"
                     aria-label="Toggle navigation menu"
+                    data-i18n-aria-label="nav-menu-toggle.aria-label"
                 >
-                    <span class="nav-menu-toggle-label" id="nav-menu-toggle-label">
+                    <span class="nav-menu-toggle-label" id="nav-menu-toggle-label" data-i18n="nav-menu-toggle-label">
                         MENU
                     </span>
                     <span class="nav-menu-toggle-icon" id="nav-menu-toggle-icon" aria-hidden="true">
@@ -67,36 +76,36 @@
             <section class="hero" id="hero">
                 <div class="hero-content" id="hero-content">
                     <div class="hero-text-container" id="hero-text-container">
-                        <p class="hero-eyebrow" id="hero-eyebrow">
+                        <p class="hero-eyebrow" id="hero-eyebrow" data-i18n="hero-eyebrow">
                             MOVEMENT / RECOVERY / PERFORMANCE
                         </p>
                         <h1 class="hero-title" id="hero-title">
-                            RECOVER <br>
-                            STRONGER. <br>
-                            <span class="hero-title-accent" id="hero-title-accent">
+                            <span data-i18n="hero-title.line1">RECOVER</span> <br>
+                            <span data-i18n="hero-title.line2">STRONGER.</span> <br>
+                            <span class="hero-title-accent" id="hero-title-accent" data-i18n="hero-title-accent">
                                 MOVE FREER.
                             </span>
                         </h1>
-                        <p class="hero-subtitle" id="hero-subtitle">
+                        <p class="hero-subtitle" id="hero-subtitle" data-i18n="hero-subtitle">
                             Movement is your greatest asset. Expert physiotherapy and personalized rehabilitation help you get back to doing what you love.
                         </p>
                         <div class="hero-actions" id="hero-actions">
-                            <a class="hero-btn" id="hero-btn" href="#appointments">
+                            <a class="hero-btn" id="hero-btn" href="#appointments" data-i18n="hero-btn">
                                 Book Your Session ↗
                             </a>
-                            <a class="hero-explore-link" id="hero-explore-link" href="#what-we-do">
+                            <a class="hero-explore-link" id="hero-explore-link" href="#what-we-do" data-i18n="hero-explore-link">
                                 EXPLORE OUR SERVICES ↓
                             </a>
                         </div>
                     </div>
 
                     <div class="hero-media" id="hero-media">
-                        <img class="hero-img" id="hero-img" src="assets/images/Running.png" alt="Athlete sprinting in stride">
+                        <img class="hero-img" id="hero-img" src="assets/images/Running.png" alt="Athlete sprinting in stride" data-i18n-alt="hero-img.alt">
                         <div class="hero-media-caption" id="hero-media-caption">
-                            <span class="hero-media-caption-fig" id="hero-media-caption-fig">
+                            <span class="hero-media-caption-fig" id="hero-media-caption-fig" data-i18n="hero-media-caption-fig">
                                 FIG. 01   /   STRIDE
                             </span>
-                            <span class="hero-media-caption-location" id="hero-media-caption-location">
+                            <span class="hero-media-caption-location" id="hero-media-caption-location" data-i18n="hero-media-caption-location">
                                 NEW CAIRO, EG
                             </span>
                         </div>
@@ -106,10 +115,10 @@
                 <div class="hero-footer" id="hero-footer">
                     <img class="hero-rule" id="hero-rule" src="assets/icons/Rule.svg?v=2" alt="">
                     <div class="hero-footer-bar" id="hero-footer-bar">
-                        <p class="hero-clinic-label" id="hero-clinic-label">
+                        <p class="hero-clinic-label" id="hero-clinic-label" data-i18n="hero-clinic-label">
                             MOTION MOVEMENT &amp; RECOVERY CLINIC
                         </p>
-                        <a class="hero-scroll-link" id="hero-scroll-link" href="#approach" aria-label="Scroll to The Motion Approach">
+                        <a class="hero-scroll-link" id="hero-scroll-link" href="#approach" aria-label="Scroll to The Motion Approach" data-i18n-aria-label="hero-scroll-link.aria-label">
                             ↓
                         </a>
                     </div>
@@ -120,55 +129,57 @@
 
         <main class="site-main" id="site-main">
 
+
+            
             <section class="approach" id="approach">
                 <div class="approach-container" id="approach-container">
                     <div class="approach-header" id="approach-header">
-                        <p class="approach-eyebrow" id="approach-eyebrow">
+                        <p class="approach-eyebrow" id="approach-eyebrow" data-i18n="approach-eyebrow">
                             01 / THE MOTION APPROACH
                         </p>
                         <h2 class="approach-title" id="approach-title">
-                            YOUR BODY. YOUR MOVEMENT.<br>
-                            YOUR COMEBACK.
+                            <span data-i18n="approach-title.line1">YOUR BODY. YOUR MOVEMENT.</span><br>
+                            <span data-i18n="approach-title.line2">YOUR COMEBACK.</span>
                         </h2>
                     </div>
 
                     <div class="approach-content" id="approach-content">
                         <div class="approach-img-wrapper" id="approach-img-wrapper">
-                            <img class="approach-img" id="approach-img" src="assets/images/Hands-on assessment.png" alt="Physiotherapist performing a hands-on knee assessment">
+                            <img class="approach-img" id="approach-img" src="assets/images/Hands-on assessment.png" alt="Physiotherapist performing a hands-on knee assessment" data-i18n-alt="approach-img.alt">
                         </div>
 
                         <div class="approach-text" id="approach-text">
-                            <p class="approach-lead" id="approach-lead">
+                            <p class="approach-lead" id="approach-lead" data-i18n="approach-lead">
                                 The first question we ask is what you want to do again. Your answer shapes the way we assess, treat and measure progress.
                             </p>
 
                             <div class="approach-steps" id="approach-steps">
                                 <div class="approach-step" id="approach-step-1">
                                     <img class="approach-step-rule" id="approach-step-rule-1" src="assets/icons/Rule-short.svg?v=2" alt="">
-                                    <p class="approach-step-label" id="approach-step-label-1">
+                                    <p class="approach-step-label" id="approach-step-label-1" data-i18n="approach-step-label-1">
                                         01   /   UNDERSTAND
                                     </p>
-                                    <p class="approach-step-description" id="approach-step-description-1">
+                                    <p class="approach-step-description" id="approach-step-description-1" data-i18n="approach-step-description-1">
                                         We start by listening to your story and observing how you move.
                                     </p>
                                 </div>
 
                                 <div class="approach-step" id="approach-step-2">
                                     <img class="approach-step-rule" id="approach-step-rule-2" src="assets/icons/Rule-short.svg?v=2" alt="">
-                                    <p class="approach-step-label" id="approach-step-label-2">
+                                    <p class="approach-step-label" id="approach-step-label-2" data-i18n="approach-step-label-2">
                                         02   /   RESTORE
                                     </p>
-                                    <p class="approach-step-description" id="approach-step-description-2">
+                                    <p class="approach-step-description" id="approach-step-description-2" data-i18n="approach-step-description-2">
                                         Your program reflects your specific needs, routines and goals.
                                     </p>
                                 </div>
 
                                 <div class="approach-step" id="approach-step-3">
                                     <img class="approach-step-rule" id="approach-step-rule-3" src="assets/icons/Rule-short.svg?v=2" alt="">
-                                    <p class="approach-step-label" id="approach-step-label-3">
+                                    <p class="approach-step-label" id="approach-step-label-3" data-i18n="approach-step-label-3">
                                         03   /   PROGRESS
                                     </p>
-                                    <p class="approach-step-description" id="approach-step-description-3">
+                                    <p class="approach-step-description" id="approach-step-description-3" data-i18n="approach-step-description-3">
                                         We work toward sustainable improvement and confidence in movement.
                                     </p>
                                 </div>
@@ -180,10 +191,10 @@
 
             <section class="what-we-do" id="what-we-do">
                 <div class="what-we-do-header" id="what-we-do-header">
-                    <p class="what-we-do-eyebrow" id="what-we-do-eyebrow">
+                    <p class="what-we-do-eyebrow" id="what-we-do-eyebrow" data-i18n="what-we-do-eyebrow">
                         02 / WHAT WE DO
                     </p>
-                    <h2 class="what-we-do-title" id="what-we-do-title">
+                    <h2 class="what-we-do-title" id="what-we-do-title" data-i18n="what-we-do-title">
                         BETTER MOVEMENT STARTS HERE.
                     </h2>
                 </div>
@@ -192,21 +203,21 @@
 
                     <article class="what-we-do-card what-we-do-card--featured" id="what-we-do-card-1">
                         <div class="what-we-do-card-img-wrapper" id="what-we-do-card-img-wrapper-1">
-                            <img class="what-we-do-card-img" id="what-we-do-card-img-1" src="assets/images/Hands-on assessment.png" alt="Sports injury rehabilitation session">
+                            <img class="what-we-do-card-img" id="what-we-do-card-img-1" src="assets/images/Hands-on assessment.png" alt="Sports injury rehabilitation session" data-i18n-alt="what-we-do-card-img-1.alt">
                         </div>
                         <div class="what-we-do-card-text" id="what-we-do-card-text-1">
-                            <p class="what-we-do-card-category" id="what-we-do-card-category-1">
+                            <p class="what-we-do-card-category" id="what-we-do-card-category-1" data-i18n="what-we-do-card-category-1">
                                 01   /   REHABILITATION
                             </p>
-                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-1">
+                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-1" data-i18n="what-we-do-card-title-1">
                                 SPORTS INJURY REHABILITATION
                             </h3>
-                            <p class="what-we-do-card-description" id="what-we-do-card-description-1">
+                            <p class="what-we-do-card-description" id="what-we-do-card-description-1" data-i18n="what-we-do-card-description-1">
                                 Rebuild the movements your sport demands, from the first controlled step to changes of pace and direction.
                             </p>
                         </div>
                         <div class="what-we-do-card-footer" id="what-we-do-card-footer-1">
-                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-1" type="button" data-detail="sports-injury">
+                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-1" type="button" data-detail="sports-injury" data-i18n="action.learnMore">
                                 LEARN MORE   ↗
                             </button>
                             <img class="what-we-do-card-rule" id="what-we-do-card-rule-1" src="assets/icons/Rule-short.svg?v=2" alt="">
@@ -215,21 +226,21 @@
 
                     <article class="what-we-do-card what-we-do-card--featured" id="what-we-do-card-2">
                         <div class="what-we-do-card-img-wrapper" id="what-we-do-card-img-wrapper-2">
-                            <img class="what-we-do-card-img" id="what-we-do-card-img-2" src="assets/images/Post-surgical rehabilitation.jpg" alt="Post-surgical rehabilitation guided stepping">
+                            <img class="what-we-do-card-img" id="what-we-do-card-img-2" src="assets/images/Post-surgical rehabilitation.jpg" alt="Post-surgical rehabilitation guided stepping" data-i18n-alt="what-we-do-card-img-2.alt">
                         </div>
                         <div class="what-we-do-card-text" id="what-we-do-card-text-2">
-                            <p class="what-we-do-card-category" id="what-we-do-card-category-2">
+                            <p class="what-we-do-card-category" id="what-we-do-card-category-2" data-i18n="what-we-do-card-category-2">
                                 02   /   REHABILITATION
                             </p>
-                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-2">
+                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-2" data-i18n="what-we-do-card-title-2">
                                 POST-SURGICAL REHABILITATION
                             </h3>
-                            <p class="what-we-do-card-description" id="what-we-do-card-description-2">
+                            <p class="what-we-do-card-description" id="what-we-do-card-description-2" data-i18n="what-we-do-card-description-2">
                                 A structured return to movement shaped around your procedure, goals and surgical team’s guidance.
                             </p>
                         </div>
                         <div class="what-we-do-card-footer" id="what-we-do-card-footer-2">
-                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-2" type="button" data-detail="post-surgical">
+                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-2" type="button" data-detail="post-surgical" data-i18n="action.learnMore">
                                 LEARN MORE   ↗
                             </button>
                             <img class="what-we-do-card-rule" id="what-we-do-card-rule-2" src="assets/icons/Rule-short.svg?v=2" alt="">
@@ -238,21 +249,21 @@
 
                     <article class="what-we-do-card" id="what-we-do-card-3">
                         <div class="what-we-do-card-img-wrapper" id="what-we-do-card-img-wrapper-3">
-                            <img class="what-we-do-card-img" id="what-we-do-card-img-3" src="assets/images/Back & neck pain.jpg" alt="Back and neck pain assessment">
+                            <img class="what-we-do-card-img" id="what-we-do-card-img-3" src="assets/images/Back & neck pain.jpg" alt="Back and neck pain assessment" data-i18n-alt="what-we-do-card-img-3.alt">
                         </div>
                         <div class="what-we-do-card-text" id="what-we-do-card-text-3">
-                            <p class="what-we-do-card-category" id="what-we-do-card-category-3">
+                            <p class="what-we-do-card-category" id="what-we-do-card-category-3" data-i18n="what-we-do-card-category-3">
                                 03   /   REHABILITATION
                             </p>
-                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-3">
+                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-3" data-i18n="what-we-do-card-title-3">
                                 BACK &amp; NECK PAIN
                             </h3>
-                            <p class="what-we-do-card-description" id="what-we-do-card-description-3">
+                            <p class="what-we-do-card-description" id="what-we-do-card-description-3" data-i18n="what-we-do-card-description-3">
                                 Explore how your spine moves and find practical ways to make work, rest and everyday activity more comfortable.
                             </p>
                         </div>
                         <div class="what-we-do-card-footer" id="what-we-do-card-footer-3">
-                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-3" type="button" data-detail="back-neck-pain">
+                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-3" type="button" data-detail="back-neck-pain" data-i18n="action.learnMore">
                                 LEARN MORE   ↗
                             </button>
                             <img class="what-we-do-card-rule" id="what-we-do-card-rule-3" src="assets/icons/Rule-shorter.svg?v=2" alt="">
@@ -261,21 +272,21 @@
 
                     <article class="what-we-do-card" id="what-we-do-card-4">
                         <div class="what-we-do-card-img-wrapper" id="what-we-do-card-img-wrapper-4">
-                            <img class="what-we-do-card-img" id="what-we-do-card-img-4" src="assets/images/Joint & muscle rehabilitation.jpg" alt="Joint and muscle mobility rehabilitation">
+                            <img class="what-we-do-card-img" id="what-we-do-card-img-4" src="assets/images/Joint & muscle rehabilitation.jpg" alt="Joint and muscle mobility rehabilitation" data-i18n-alt="what-we-do-card-img-4.alt">
                         </div>
                         <div class="what-we-do-card-text" id="what-we-do-card-text-4">
-                            <p class="what-we-do-card-category" id="what-we-do-card-category-4">
+                            <p class="what-we-do-card-category" id="what-we-do-card-category-4" data-i18n="what-we-do-card-category-4">
                                 04   /   REHABILITATION
                             </p>
-                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-4">
+                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-4" data-i18n="what-we-do-card-title-4">
                                 JOINT &amp; MUSCLE REHABILITATION
                             </h3>
-                            <p class="what-we-do-card-description" id="what-we-do-card-description-4">
+                            <p class="what-we-do-card-description" id="what-we-do-card-description-4" data-i18n="what-we-do-card-description-4">
                                 Work on mobility, strength and control around the joints and muscles involved in your daily activities.
                             </p>
                         </div>
                         <div class="what-we-do-card-footer" id="what-we-do-card-footer-4">
-                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-4" type="button" data-detail="joint-muscle">
+                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-4" type="button" data-detail="joint-muscle" data-i18n="action.learnMore">
                                 LEARN MORE   ↗
                             </button>
                             <img class="what-we-do-card-rule" id="what-we-do-card-rule-4" src="assets/icons/Rule-shorter.svg?v=2" alt="">
@@ -284,21 +295,21 @@
 
                     <article class="what-we-do-card" id="what-we-do-card-5">
                         <div class="what-we-do-card-img-wrapper" id="what-we-do-card-img-wrapper-5">
-                            <img class="what-we-do-card-img" id="what-we-do-card-img-5" src="assets/images/Posture & movement correction.jpg" alt="Balance and posture movement correction drill">
+                            <img class="what-we-do-card-img" id="what-we-do-card-img-5" src="assets/images/Posture & movement correction.jpg" alt="Balance and posture movement correction drill" data-i18n-alt="what-we-do-card-img-5.alt">
                         </div>
                         <div class="what-we-do-card-text" id="what-we-do-card-text-5">
-                            <p class="what-we-do-card-category" id="what-we-do-card-category-5">
+                            <p class="what-we-do-card-category" id="what-we-do-card-category-5" data-i18n="what-we-do-card-category-5">
                                 05   /   REHABILITATION
                             </p>
-                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-5">
+                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-5" data-i18n="what-we-do-card-title-5">
                                 POSTURE &amp; MOVEMENT CORRECTION
                             </h3>
-                            <p class="what-we-do-card-description" id="what-we-do-card-description-5">
+                            <p class="what-we-do-card-description" id="what-we-do-card-description-5" data-i18n="what-we-do-card-description-5">
                                 Look closely at the way you sit, lift and move. Practise exercises chosen for your individual needs.
                             </p>
                         </div>
                         <div class="what-we-do-card-footer" id="what-we-do-card-footer-5">
-                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-5" type="button" data-detail="posture-movement">
+                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-5" type="button" data-detail="posture-movement" data-i18n="action.learnMore">
                                 LEARN MORE   ↗
                             </button>
                             <img class="what-we-do-card-rule" id="what-we-do-card-rule-5" src="assets/icons/Rule-shorter.svg?v=2" alt="">
@@ -307,21 +318,21 @@
 
                     <article class="what-we-do-card" id="what-we-do-card-6">
                         <div class="what-we-do-card-img-wrapper" id="what-we-do-card-img-wrapper-6">
-                            <img class="what-we-do-card-img" id="what-we-do-card-img-6" src="assets/images/Performance & injury prevention.jpg" alt="Cable strength training for performance and injury prevention">
+                            <img class="what-we-do-card-img" id="what-we-do-card-img-6" src="assets/images/Performance & injury prevention.jpg" alt="Cable strength training for performance and injury prevention" data-i18n-alt="what-we-do-card-img-6.alt">
                         </div>
                         <div class="what-we-do-card-text" id="what-we-do-card-text-6">
-                            <p class="what-we-do-card-category" id="what-we-do-card-category-6">
+                            <p class="what-we-do-card-category" id="what-we-do-card-category-6" data-i18n="what-we-do-card-category-6">
                                 06   /   REHABILITATION
                             </p>
-                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-6">
+                            <h3 class="what-we-do-card-title" id="what-we-do-card-title-6" data-i18n="what-we-do-card-title-6">
                                 PERFORMANCE &amp; INJURY PREVENTION
                             </h3>
-                            <p class="what-we-do-card-description" id="what-we-do-card-description-6">
+                            <p class="what-we-do-card-description" id="what-we-do-card-description-6" data-i18n="what-we-do-card-description-6">
                                 Build the strength, balance and movement skills that support your training routine.
                             </p>
                         </div>
                         <div class="what-we-do-card-footer" id="what-we-do-card-footer-6">
-                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-6" type="button" data-detail="performance-prevention">
+                            <button class="what-we-do-card-btn" id="what-we-do-card-btn-6" type="button" data-detail="performance-prevention" data-i18n="action.learnMore">
                                 LEARN MORE   ↗
                             </button>
                             <img class="what-we-do-card-rule" id="what-we-do-card-rule-6" src="assets/icons/Rule-shorter.svg?v=2" alt="">
@@ -333,10 +344,10 @@
 
             <section class="how-it-works" id="how-it-works">
                 <div class="how-it-works-header" id="how-it-works-header">
-                    <p class="how-it-works-eyebrow" id="how-it-works-eyebrow">
+                    <p class="how-it-works-eyebrow" id="how-it-works-eyebrow" data-i18n="how-it-works-eyebrow">
                         03 / HOW IT WORKS
                     </p>
-                    <h2 class="how-it-works-title" id="how-it-works-title">
+                    <h2 class="how-it-works-title" id="how-it-works-title" data-i18n="how-it-works-title">
                         EVERY COMEBACK HAS A PROCESS.
                     </h2>
                 </div>
@@ -348,10 +359,10 @@
                             <p class="how-it-works-card-number" id="how-it-works-card-number-1">
                                 01
                             </p>
-                            <h3 class="how-it-works-card-title" id="how-it-works-card-title-1">
+                            <h3 class="how-it-works-card-title" id="how-it-works-card-title-1" data-i18n="how-it-works-card-title-1">
                                 ASSESS
                             </h3>
-                            <p class="how-it-works-card-description" id="how-it-works-card-description-1">
+                            <p class="how-it-works-card-description" id="how-it-works-card-description-1" data-i18n="how-it-works-card-description-1">
                                 Tell us what feels different and what you want to return to. We assess the movements that matter to you.
                             </p>
                         </div>
@@ -363,10 +374,10 @@
                             <p class="how-it-works-card-number" id="how-it-works-card-number-2">
                                 02
                             </p>
-                            <h3 class="how-it-works-card-title" id="how-it-works-card-title-2">
+                            <h3 class="how-it-works-card-title" id="how-it-works-card-title-2" data-i18n="how-it-works-card-title-2">
                                 PLAN
                             </h3>
-                            <p class="how-it-works-card-description" id="how-it-works-card-description-2">
+                            <p class="how-it-works-card-description" id="how-it-works-card-description-2" data-i18n="how-it-works-card-description-2">
                                 Together we choose priorities, exercises and a pace that fits your starting point.
                             </p>
                         </div>
@@ -378,10 +389,10 @@
                             <p class="how-it-works-card-number" id="how-it-works-card-number-3">
                                 03
                             </p>
-                            <h3 class="how-it-works-card-title" id="how-it-works-card-title-3">
+                            <h3 class="how-it-works-card-title" id="how-it-works-card-title-3" data-i18n="how-it-works.recover">
                                 RECOVER
                             </h3>
-                            <p class="how-it-works-card-description" id="how-it-works-card-description-3">
+                            <p class="how-it-works-card-description" id="how-it-works-card-description-3" data-i18n="how-it-works-card-description-3">
                                 Practise with your physiotherapist, then build those movements into your week.
                             </p>
                         </div>
@@ -393,10 +404,10 @@
                             <p class="how-it-works-card-number" id="how-it-works-card-number-4">
                                 04
                             </p>
-                            <h3 class="how-it-works-card-title" id="how-it-works-card-title-4">
+                            <h3 class="how-it-works-card-title" id="how-it-works-card-title-4" data-i18n="how-it-works-card-title-4">
                                 PROGRESS
                             </h3>
-                            <p class="how-it-works-card-description" id="how-it-works-card-description-4">
+                            <p class="how-it-works-card-description" id="how-it-works-card-description-4" data-i18n="how-it-works-card-description-4">
                                 Review what has changed and adjust your program as your capacity grows.
                             </p>
                         </div>
@@ -406,7 +417,7 @@
 
             <section class="the-difference" id="the-difference">
                 <div class="the-difference-header" id="the-difference-header">
-                    <p class="the-difference-eyebrow" id="the-difference-eyebrow">
+                    <p class="the-difference-eyebrow" id="the-difference-eyebrow" data-i18n="the-difference-eyebrow">
                         04 / THE DIFFERENCE
                     </p>
                 </div>
@@ -415,21 +426,21 @@
                     <article class="the-difference-card" id="the-difference-card">
                         <div class="the-difference-card-text" id="the-difference-card-text">
                             <h2 class="the-difference-title" id="the-difference-title">
-                                RECOVERY IS<br>
-                                PERSONAL. YOUR<br>
-                                CARE SHOULD BE TOO.
+                                <span data-i18n="the-difference-title.line1">RECOVERY IS</span><br>
+                                <span data-i18n="the-difference-title.line2">PERSONAL. YOUR</span><br>
+                                <span data-i18n="the-difference-title.line3">CARE SHOULD BE TOO.</span>
                             </h2>
-                            <p class="the-difference-description" id="the-difference-description">
+                            <p class="the-difference-description" id="the-difference-description" data-i18n="the-difference-description">
                                 In a comfortable, purpose-built studio, experienced clinicians combine modern assessment equipment with the most important part of the process — listening to you.
                             </p>
                             <img class="the-difference-rule" id="the-difference-rule" src="assets/icons/Rule-short.svg?v=2" alt="">
-                            <p class="the-difference-summary" id="the-difference-summary">
+                            <p class="the-difference-summary" id="the-difference-summary" data-i18n="the-difference-summary">
                                 One clinician guiding your care. A program built for your goals. Regular reviews that make progress visible.
                             </p>
                         </div>
 
                         <div class="the-difference-card-img-wrapper" id="the-difference-card-img-wrapper">
-                            <img class="the-difference-card-img" id="the-difference-card-img" src="assets/images/Rehabilitation studio.png" alt="MOTION rehabilitation studio interior">
+                            <img class="the-difference-card-img" id="the-difference-card-img" src="assets/images/Rehabilitation studio.png" alt="MOTION rehabilitation studio interior" data-i18n-alt="the-difference-card-img.alt">
                         </div>
                     </article>
                 </div>
@@ -438,13 +449,13 @@
             <section class="team" id="team">
                 <div class="team-container" id="team-container">
                     <div class="team-header" id="team-header">
-                        <p class="team-eyebrow" id="team-eyebrow">
+                        <p class="team-eyebrow" id="team-eyebrow" data-i18n="team-eyebrow">
                             05 / THE PEOPLE BEHIND YOUR PROGRESS
                         </p>
-                        <h2 class="team-title" id="team-title">
+                        <h2 class="team-title" id="team-title" data-i18n="team-title">
                             EXPERTISE THAT MOVES WITH YOU.
                         </h2>
-                        <p class="team-note" id="team-note">
+                        <p class="team-note" id="team-note" data-i18n="team-note">
                             Licensed musculoskeletal &amp; sports physiotherapists • One-on-one clinical care
                         </p>
                     </div>
@@ -452,63 +463,63 @@
                     <div class="team-cards" id="team-cards">
                         <article class="team-card" id="team-card-1">
                             <div class="team-card-img-wrapper" id="team-card-img-wrapper-1">
-                                <img class="team-card-img" id="team-card-img-1" src="assets/images/Dr. Adam Hassan.png" alt="Portrait of Dr. Adam Hassan">
+                                <img class="team-card-img" id="team-card-img-1" src="assets/images/Dr. Adam Hassan.png" alt="Portrait of Dr. Adam Hassan" data-i18n-alt="team-card-img-1.alt">
                             </div>
-                            <p class="team-card-index" id="team-card-index-1">
+                            <p class="team-card-index" id="team-card-index-1" data-i18n="team-card-index-1">
                                 01   /   CLINICAL TEAM
                             </p>
-                            <h3 class="team-card-name" id="team-card-name-1">
+                            <h3 class="team-card-name" id="team-card-name-1" data-i18n="team-card-name-1">
                                 Dr. Adam Hassan
                             </h3>
-                            <p class="team-card-role" id="team-card-role-1">
+                            <p class="team-card-role" id="team-card-role-1" data-i18n="team-card-role-1">
                                 Sports Physiotherapist
                             </p>
-                            <p class="team-card-bio" id="team-card-bio-1">
+                            <p class="team-card-bio" id="team-card-bio-1" data-i18n="team-card-bio-1">
                                 Adam works with athletes on the small transitions between rehabilitation and the demands of play.
                             </p>
-                            <button class="team-card-btn" id="team-card-btn-1" type="button" data-detail="dr-adam-hassan">
+                            <button class="team-card-btn" id="team-card-btn-1" type="button" data-detail="dr-adam-hassan" data-i18n="action.viewProfile">
                                 VIEW PROFILE   ↗
                             </button>
                         </article>
 
                         <article class="team-card" id="team-card-2">
                             <div class="team-card-img-wrapper" id="team-card-img-wrapper-2">
-                                <img class="team-card-img" id="team-card-img-2" src="assets/images/Dr. Lina Adel.png" alt="Portrait of Dr. Lina Adel">
+                                <img class="team-card-img" id="team-card-img-2" src="assets/images/Dr. Lina Adel.png" alt="Portrait of Dr. Lina Adel" data-i18n-alt="team-card-img-2.alt">
                             </div>
-                            <p class="team-card-index" id="team-card-index-2">
+                            <p class="team-card-index" id="team-card-index-2" data-i18n="team-card-index-2">
                                 02   /   CLINICAL TEAM
                             </p>
-                            <h3 class="team-card-name" id="team-card-name-2">
+                            <h3 class="team-card-name" id="team-card-name-2" data-i18n="team-card-name-2">
                                 Dr. Lina Adel
                             </h3>
-                            <p class="team-card-role" id="team-card-role-2">
+                            <p class="team-card-role" id="team-card-role-2" data-i18n="team-card-role-2">
                                 Musculoskeletal Physiotherapist
                             </p>
-                            <p class="team-card-bio" id="team-card-bio-2">
+                            <p class="team-card-bio" id="team-card-bio-2" data-i18n="team-card-bio-2">
                                 Lina helps people understand their movement habits and build confidence in everyday tasks.
                             </p>
-                            <button class="team-card-btn" id="team-card-btn-2" type="button" data-detail="dr-lina-adel">
+                            <button class="team-card-btn" id="team-card-btn-2" type="button" data-detail="dr-lina-adel" data-i18n="action.viewProfile">
                                 VIEW PROFILE   ↗
                             </button>
                         </article>
 
                         <article class="team-card" id="team-card-3">
                             <div class="team-card-img-wrapper" id="team-card-img-wrapper-3">
-                                <img class="team-card-img" id="team-card-img-3" src="assets/images/Dr. Omar Nabil.png" alt="Portrait of Dr. Omar Nabil">
+                                <img class="team-card-img" id="team-card-img-3" src="assets/images/Dr. Omar Nabil.png" alt="Portrait of Dr. Omar Nabil" data-i18n-alt="team-card-img-3.alt">
                             </div>
-                            <p class="team-card-index" id="team-card-index-3">
+                            <p class="team-card-index" id="team-card-index-3" data-i18n="team-card-index-3">
                                 03   /   CLINICAL TEAM
                             </p>
-                            <h3 class="team-card-name" id="team-card-name-3">
+                            <h3 class="team-card-name" id="team-card-name-3" data-i18n="team-card-name-3">
                                 Dr. Omar Nabil
                             </h3>
-                            <p class="team-card-role" id="team-card-role-3">
+                            <p class="team-card-role" id="team-card-role-3" data-i18n="team-card-role-3">
                                 Rehabilitation Specialist
                             </p>
-                            <p class="team-card-bio" id="team-card-bio-3">
+                            <p class="team-card-bio" id="team-card-bio-3" data-i18n="team-card-bio-3">
                                 Omar develops progressive routines around the practical challenges people face after surgery.
                             </p>
-                            <button class="team-card-btn" id="team-card-btn-3" type="button" data-detail="dr-omar-nabil">
+                            <button class="team-card-btn" id="team-card-btn-3" type="button" data-detail="dr-omar-nabil" data-i18n="action.viewProfile">
                                 VIEW PROFILE   ↗
                             </button>
                         </article>
@@ -518,66 +529,66 @@
 
             <section class="our-space" id="our-space">
                 <div class="our-space-header" id="our-space-header">
-                    <p class="our-space-eyebrow" id="our-space-eyebrow">
+                    <p class="our-space-eyebrow" id="our-space-eyebrow" data-i18n="our-space-eyebrow">
                         06 / OUR SPACE
                     </p>
                     <h2 class="our-space-title" id="our-space-title">
-                        BUILT FOR MOVEMENT.<br>
-                        DESIGNED FOR RECOVERY.
+                        <span data-i18n="our-space-title.line1">BUILT FOR MOVEMENT.</span><br>
+                        <span data-i18n="our-space-title.line2">DESIGNED FOR RECOVERY.</span>
                     </h2>
                 </div>
 
                 <div class="our-space-cards" id="our-space-cards">
                     <article class="our-space-card our-space-card--wide" id="our-space-card-1">
                         <div class="our-space-card-img-wrapper" id="our-space-card-img-wrapper-1">
-                            <img class="our-space-card-img" id="our-space-card-img-1" src="assets/images/Reception.png" alt="MOTION clinic reception desk">
+                            <img class="our-space-card-img" id="our-space-card-img-1" src="assets/images/Reception.png" alt="MOTION clinic reception desk" data-i18n-alt="our-space-card-img-1.alt">
                         </div>
-                        <p class="our-space-card-caption" id="our-space-card-caption-1">
+                        <p class="our-space-card-caption" id="our-space-card-caption-1" data-i18n="our-space-card-caption-1">
                             01   /   RECEPTION
                         </p>
                     </article>
 
                     <article class="our-space-card" id="our-space-card-2">
                         <div class="our-space-card-img-wrapper" id="our-space-card-img-wrapper-2">
-                            <img class="our-space-card-img" id="our-space-card-img-2" src="assets/images/Treatment room.png" alt="Private physiotherapy treatment room">
+                            <img class="our-space-card-img" id="our-space-card-img-2" src="assets/images/Treatment room.png" alt="Private physiotherapy treatment room" data-i18n-alt="our-space-card-img-2.alt">
                         </div>
-                        <p class="our-space-card-caption" id="our-space-card-caption-2">
+                        <p class="our-space-card-caption" id="our-space-card-caption-2" data-i18n="our-space-card-caption-2">
                             02   /   TREATMENT ROOM
                         </p>
                     </article>
 
                     <article class="our-space-card" id="our-space-card-3">
                         <div class="our-space-card-img-wrapper" id="our-space-card-img-wrapper-3">
-                            <img class="our-space-card-img" id="our-space-card-img-3" src="assets/images/Rehabilitation floor.png" alt="Open rehabilitation floor">
+                            <img class="our-space-card-img" id="our-space-card-img-3" src="assets/images/Rehabilitation floor.png" alt="Open rehabilitation floor" data-i18n-alt="our-space-card-img-3.alt">
                         </div>
-                        <p class="our-space-card-caption" id="our-space-card-caption-3">
+                        <p class="our-space-card-caption" id="our-space-card-caption-3" data-i18n="our-space-card-caption-3">
                             03   /   REHABILITATION FLOOR
                         </p>
                     </article>
 
                     <article class="our-space-card our-space-card--wide" id="our-space-card-4">
                         <div class="our-space-card-img-wrapper" id="our-space-card-img-wrapper-4">
-                            <img class="our-space-card-img" id="our-space-card-img-4" src="assets/images/Strength & mobility.png" alt="Strength and mobility equipment zone">
+                            <img class="our-space-card-img" id="our-space-card-img-4" src="assets/images/Strength & mobility.png" alt="Strength and mobility equipment zone" data-i18n-alt="our-space-card-img-4.alt">
                         </div>
-                        <p class="our-space-card-caption" id="our-space-card-caption-4">
+                        <p class="our-space-card-caption" id="our-space-card-caption-4" data-i18n="our-space-card-caption-4">
                             04   /   STRENGTH &amp; MOBILITY
                         </p>
                     </article>
 
                     <article class="our-space-card our-space-card--wide" id="our-space-card-5">
                         <div class="our-space-card-img-wrapper" id="our-space-card-img-wrapper-5">
-                            <img class="our-space-card-img" id="our-space-card-img-5" src="assets/images/Assessment room.png" alt="Movement assessment room">
+                            <img class="our-space-card-img" id="our-space-card-img-5" src="assets/images/Assessment room.png" alt="Movement assessment room" data-i18n-alt="our-space-card-img-5.alt">
                         </div>
-                        <p class="our-space-card-caption" id="our-space-card-caption-5">
+                        <p class="our-space-card-caption" id="our-space-card-caption-5" data-i18n="our-space-card-caption-5">
                             05   /   ASSESSMENT ROOM
                         </p>
                     </article>
 
                     <article class="our-space-card" id="our-space-card-6">
                         <div class="our-space-card-img-wrapper" id="our-space-card-img-wrapper-6">
-                            <img class="our-space-card-img" id="our-space-card-img-6" src="assets/images/Recovery lounge.png" alt="Calm patient recovery lounge">
+                            <img class="our-space-card-img" id="our-space-card-img-6" src="assets/images/Recovery lounge.png" alt="Calm patient recovery lounge" data-i18n-alt="our-space-card-img-6.alt">
                         </div>
-                        <p class="our-space-card-caption" id="our-space-card-caption-6">
+                        <p class="our-space-card-caption" id="our-space-card-caption-6" data-i18n="our-space-card-caption-6">
                             06   /   RECOVERY LOUNGE
                         </p>
                     </article>
@@ -586,13 +597,13 @@
 
             <section class="progress-and-results" id="progress-and-results">
                 <div class="progress-and-results-header" id="progress-and-results-header">
-                    <p class="progress-and-results-eyebrow" id="progress-and-results-eyebrow">
+                    <p class="progress-and-results-eyebrow" id="progress-and-results-eyebrow" data-i18n="progress-and-results-eyebrow">
                         07 / PROGRESS &amp; RESULTS
                     </p>
-                    <h2 class="progress-and-results-title" id="progress-and-results-title">
+                    <h2 class="progress-and-results-title" id="progress-and-results-title" data-i18n="progress-and-results-title">
                         PROGRESS IS BUILT ONE STEP AT A TIME.
                     </h2>
-                    <p class="progress-and-results-note" id="progress-and-results-note">
+                    <p class="progress-and-results-note" id="progress-and-results-note" data-i18n="progress-and-results-note">
                         Individual recovery journeys shaped around each person’s sport, routine and daily movement goals.
                     </p>
                 </div>
@@ -600,42 +611,42 @@
                 <div class="progress-and-results-cards" id="progress-and-results-cards">
                     <article class="progress-and-results-card" id="progress-and-results-card-1">
                         <div class="progress-and-results-card-img-wrapper" id="progress-and-results-card-img-wrapper-1">
-                            <img class="progress-and-results-card-img" id="progress-and-results-card-img-1" src="assets/images/Back to the court.png" alt="Rehabilitation strength training for court return">
+                            <img class="progress-and-results-card-img" id="progress-and-results-card-img-1" src="assets/images/Back to the court.png" alt="Rehabilitation strength training for court return" data-i18n-alt="progress-and-results-card-img-1.alt">
                         </div>
-                        <p class="progress-and-results-card-meta" id="progress-and-results-card-meta-1">
+                        <p class="progress-and-results-card-meta" id="progress-and-results-card-meta-1" data-i18n="progress-and-results-card-meta-1">
                             YOUSSEF, 26   /   CASE 01
                         </p>
-                        <h3 class="progress-and-results-card-title" id="progress-and-results-card-title-1">
+                        <h3 class="progress-and-results-card-title" id="progress-and-results-card-title-1" data-i18n="progress-and-results-card-title-1">
                             BACK TO THE COURT
                         </h3>
 
                         <div class="progress-and-results-steps" id="progress-and-results-steps-1">
                             <div class="progress-and-results-step" id="progress-and-results-step-1-1">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-1-1" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-1-1">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-1-1" data-i18n="progress-and-results-step-label-1-1">
                                     01   /   STARTING POINT
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-1-1">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-1-1" data-i18n="progress-and-results-step-text-1-1">
                                     An ankle injury interrupted his weekly basketball game.
                                 </p>
                             </div>
 
                             <div class="progress-and-results-step" id="progress-and-results-step-1-2">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-1-2" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-1-2">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-1-2" data-i18n="progress-and-results-step-label-1-2">
                                     02   /   REHABILITATION FOCUS
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-1-2">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-1-2" data-i18n="progress-and-results-step-text-1-2">
                                     Balance work and controlled changes of direction.
                                 </p>
                             </div>
 
                             <div class="progress-and-results-step" id="progress-and-results-step-1-3">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-1-3" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-1-3">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-1-3" data-i18n="approach-step-label-3">
                                     03   /   PROGRESS
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-1-3">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-1-3" data-i18n="progress-and-results-step-text-1-3">
                                     He gradually rejoined warm-ups and short practice drills.
                                 </p>
                             </div>
@@ -644,42 +655,42 @@
 
                     <article class="progress-and-results-card" id="progress-and-results-card-2">
                         <div class="progress-and-results-card-img-wrapper" id="progress-and-results-card-img-wrapper-2">
-                            <img class="progress-and-results-card-img" id="progress-and-results-card-img-2" src="assets/images/Taking the stairs again.png" alt="Supported stepping exercise after knee surgery">
+                            <img class="progress-and-results-card-img" id="progress-and-results-card-img-2" src="assets/images/Taking the stairs again.png" alt="Supported stepping exercise after knee surgery" data-i18n-alt="progress-and-results-card-img-2.alt">
                         </div>
-                        <p class="progress-and-results-card-meta" id="progress-and-results-card-meta-2">
+                        <p class="progress-and-results-card-meta" id="progress-and-results-card-meta-2" data-i18n="progress-and-results-card-meta-2">
                             MARIAM, 54   /   CASE 02
                         </p>
-                        <h3 class="progress-and-results-card-title" id="progress-and-results-card-title-2">
+                        <h3 class="progress-and-results-card-title" id="progress-and-results-card-title-2" data-i18n="progress-and-results-card-title-2">
                             TAKING THE STAIRS AGAIN
                         </h3>
 
                         <div class="progress-and-results-steps" id="progress-and-results-steps-2">
                             <div class="progress-and-results-step" id="progress-and-results-step-2-1">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-2-1" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-2-1">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-2-1" data-i18n="progress-and-results-step-label-1-1">
                                     01   /   STARTING POINT
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-2-1">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-2-1" data-i18n="progress-and-results-step-text-2-1">
                                     After knee surgery, the stairs at home felt daunting.
                                 </p>
                             </div>
 
                             <div class="progress-and-results-step" id="progress-and-results-step-2-2">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-2-2" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-2-2">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-2-2" data-i18n="progress-and-results-step-label-1-2">
                                     02   /   REHABILITATION FOCUS
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-2-2">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-2-2" data-i18n="progress-and-results-step-text-2-2">
                                     Supported stepping and gradual strength work.
                                 </p>
                             </div>
 
                             <div class="progress-and-results-step" id="progress-and-results-step-2-3">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-2-3" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-2-3">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-2-3" data-i18n="approach-step-label-3">
                                     03   /   PROGRESS
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-2-3">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-2-3" data-i18n="progress-and-results-step-text-2-3">
                                     She began using the landing as a rest point and felt more confident on the stairs.
                                 </p>
                             </div>
@@ -688,42 +699,42 @@
 
                     <article class="progress-and-results-card" id="progress-and-results-card-3">
                         <div class="progress-and-results-card-img-wrapper" id="progress-and-results-card-img-wrapper-3">
-                            <img class="progress-and-results-card-img" id="progress-and-results-card-img-3" src="assets/images/Moving through the workday.png" alt="Neck and posture movement check for desk work">
+                            <img class="progress-and-results-card-img" id="progress-and-results-card-img-3" src="assets/images/Moving through the workday.png" alt="Neck and posture movement check for desk work" data-i18n-alt="progress-and-results-card-img-3.alt">
                         </div>
-                        <p class="progress-and-results-card-meta" id="progress-and-results-card-meta-3">
+                        <p class="progress-and-results-card-meta" id="progress-and-results-card-meta-3" data-i18n="progress-and-results-card-meta-3">
                             NOUR, 32   /   CASE 03
                         </p>
-                        <h3 class="progress-and-results-card-title" id="progress-and-results-card-title-3">
+                        <h3 class="progress-and-results-card-title" id="progress-and-results-card-title-3" data-i18n="progress-and-results-card-title-3">
                             MOVING THROUGH THE WORKDAY
                         </h3>
 
                         <div class="progress-and-results-steps" id="progress-and-results-steps-3">
                             <div class="progress-and-results-step" id="progress-and-results-step-3-1">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-3-1" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-3-1">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-3-1" data-i18n="progress-and-results-step-label-1-1">
                                     01   /   STARTING POINT
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-3-1">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-3-1" data-i18n="progress-and-results-step-text-3-1">
                                     Long desk sessions made it uncomfortable to turn her neck.
                                 </p>
                             </div>
 
                             <div class="progress-and-results-step" id="progress-and-results-step-3-2">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-3-2" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-3-2">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-3-2" data-i18n="progress-and-results-step-label-1-2">
                                     02   /   REHABILITATION FOCUS
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-3-2">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-3-2" data-i18n="progress-and-results-step-text-3-2">
                                     Movement breaks and a routine built around her working hours.
                                 </p>
                             </div>
 
                             <div class="progress-and-results-step" id="progress-and-results-step-3-3">
                                 <img class="progress-and-results-step-rule" id="progress-and-results-step-rule-3-3" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-3-3">
+                                <p class="progress-and-results-step-label" id="progress-and-results-step-label-3-3" data-i18n="approach-step-label-3">
                                     03   /   PROGRESS
                                 </p>
-                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-3-3">
+                                <p class="progress-and-results-step-text" id="progress-and-results-step-text-3-3" data-i18n="progress-and-results-step-text-3-3">
                                     She found a rhythm that made her commute and desk time easier.
                                 </p>
                             </div>
@@ -734,13 +745,13 @@
 
             <section class="real-connections" id="real-connections">
                 <div class="real-connections-header" id="real-connections-header">
-                    <p class="real-connections-eyebrow" id="real-connections-eyebrow">
+                    <p class="real-connections-eyebrow" id="real-connections-eyebrow" data-i18n="real-connections-eyebrow">
                         08 / REAL CONNECTIONS
                     </p>
-                    <h2 class="real-connections-title" id="real-connections-title">
+                    <h2 class="real-connections-title" id="real-connections-title" data-i18n="real-connections-title">
                         BETTER CARE. BETTER EXPERIENCES.
                     </h2>
-                    <p class="real-connections-note" id="real-connections-note">
+                    <p class="real-connections-note" id="real-connections-note" data-i18n="real-connections-note">
                         Reflections from patients returning to sport, work and everyday movement.
                     </p>
                 </div>
@@ -748,39 +759,39 @@
                 <div class="real-connections-cards" id="real-connections-cards">
                     <article class="real-connections-card" id="real-connections-card-1">
                         <img class="real-connections-card-rule" id="real-connections-card-rule-1" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                        <blockquote class="real-connections-card-quote" id="real-connections-card-quote-1">
+                        <blockquote class="real-connections-card-quote" id="real-connections-card-quote-1" data-i18n="real-connections-card-quote-1">
                             “I understood why each drill mattered when I stepped back onto the court.”
                         </blockquote>
-                        <p class="real-connections-card-author" id="real-connections-card-author-1">
+                        <p class="real-connections-card-author" id="real-connections-card-author-1" data-i18n="real-connections-card-author-1">
                             YOUSSEF A.
                         </p>
-                        <p class="real-connections-card-service" id="real-connections-card-service-1">
+                        <p class="real-connections-card-service" id="real-connections-card-service-1" data-i18n="service.sports-injury">
                             Sports injury rehabilitation
                         </p>
                     </article>
 
                     <article class="real-connections-card" id="real-connections-card-2">
                         <img class="real-connections-card-rule" id="real-connections-card-rule-2" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                        <blockquote class="real-connections-card-quote" id="real-connections-card-quote-2">
+                        <blockquote class="real-connections-card-quote" id="real-connections-card-quote-2" data-i18n="real-connections-card-quote-2">
                             “We worked on the stairs I actually use at home. That made the sessions feel personal.”
                         </blockquote>
-                        <p class="real-connections-card-author" id="real-connections-card-author-2">
+                        <p class="real-connections-card-author" id="real-connections-card-author-2" data-i18n="real-connections-card-author-2">
                             MARIAM H.
                         </p>
-                        <p class="real-connections-card-service" id="real-connections-card-service-2">
+                        <p class="real-connections-card-service" id="real-connections-card-service-2" data-i18n="service.post-surgical">
                             Post-surgical rehabilitation
                         </p>
                     </article>
 
                     <article class="real-connections-card" id="real-connections-card-3">
                         <img class="real-connections-card-rule" id="real-connections-card-rule-3" src="assets/icons/Rule-shorter.svg?v=2" alt="">
-                        <blockquote class="real-connections-card-quote" id="real-connections-card-quote-3">
+                        <blockquote class="real-connections-card-quote" id="real-connections-card-quote-3" data-i18n="real-connections-card-quote-3">
                             “The plan fit into my workday. I felt comfortable asking for adjustments.”
                         </blockquote>
-                        <p class="real-connections-card-author" id="real-connections-card-author-3">
+                        <p class="real-connections-card-author" id="real-connections-card-author-3" data-i18n="real-connections-card-author-3">
                             NOUR S.
                         </p>
-                        <p class="real-connections-card-service" id="real-connections-card-service-3">
+                        <p class="real-connections-card-service" id="real-connections-card-service-3" data-i18n="service.back-neck-pain">
                             Back &amp; neck pain
                         </p>
                     </article>
@@ -790,24 +801,24 @@
             <section class="appointments" id="appointments">
                 <div class="appointments-container" id="appointments-container">
                     <div class="appointments-content" id="appointments-content">
-                        <p class="appointments-eyebrow" id="appointments-eyebrow">
+                        <p class="appointments-eyebrow" id="appointments-eyebrow" data-i18n="appointments-eyebrow">
                             APPOINTMENTS / NEW CAIRO
                         </p>
                         <h2 class="appointments-title" id="appointments-title">
-                            YOUR NEXT MOVE<br>
-                            STARTS HERE.
+                            <span data-i18n="appointments-title.line1">YOUR NEXT MOVE</span><br>
+                            <span data-i18n="appointments-title.line2">STARTS HERE.</span>
                         </h2>
-                        <p class="appointments-description" id="appointments-description">
+                        <p class="appointments-description" id="appointments-description" data-i18n="appointments-description">
                             Take the first step toward better movement. Book a consultation and start building your personal recovery plan.
                         </p>
                         <img class="appointments-rule" id="appointments-rule" src="assets/icons/Rule-short.svg?v=2" alt="">
-                        <a class="appointments-whatsapp-link" id="appointments-whatsapp-link" href="#location-and-contact">
+                        <a class="appointments-whatsapp-link" id="appointments-whatsapp-link" href="#location-and-contact" data-i18n="appointments-whatsapp-link">
                             WHATSAPP    ↗
                         </a>
-                        <p class="appointments-phone" id="appointments-phone">
+                        <p class="appointments-phone" dir="ltr" id="appointments-phone">
                             +201 XXX XXX XXX
                         </p>
-                        <p class="appointments-note" id="appointments-note">
+                        <p class="appointments-note" id="appointments-note" data-i18n="appointments-note">
                             Fifth Settlement, New Cairo • Confirmations within 24 hours.
                         </p>
                     </div>
@@ -815,27 +826,30 @@
                     <div class="appointments-form-wrapper" id="appointments-form-wrapper">
                         <form class="appointments-form" id="appointments-form" action="#" method="post" novalidate>
                             <div class="appointments-form-field" id="appointments-form-field-1">
-                                <label class="appointments-label" id="appointments-label-name" for="appointments-input-name">
+                                <label class="appointments-label" id="appointments-label-name" for="appointments-input-name" data-i18n="appointments-label-name">
                                     Full name
                                 </label>
                                 <input
                                     class="appointments-input"
                                     id="appointments-input-name"
+                                    dir="auto"
                                     type="text"
                                     name="fullName"
                                     placeholder="Enter your full name"
                                     autocomplete="name"
                                     required
+                                    data-i18n-placeholder="appointments-input-name.placeholder"
                                 >
                             </div>
 
                             <div class="appointments-form-field" id="appointments-form-field-2">
-                                <label class="appointments-label" id="appointments-label-phone" for="appointments-input-phone">
+                                <label class="appointments-label" id="appointments-label-phone" for="appointments-input-phone" data-i18n="appointments-label-phone">
                                     Phone number
                                 </label>
                                 <input
                                     class="appointments-input"
                                     id="appointments-input-phone"
+                                    dir="ltr"
                                     type="tel"
                                     name="phone"
                                     placeholder="+20 ..."
@@ -845,12 +859,13 @@
                             </div>
 
                             <div class="appointments-form-field" id="appointments-form-field-3">
-                                <label class="appointments-label" id="appointments-label-email" for="appointments-input-email">
+                                <label class="appointments-label" id="appointments-label-email" for="appointments-input-email" data-i18n="appointments-label-email">
                                     Email address
                                 </label>
                                 <input
                                     class="appointments-input"
                                     id="appointments-input-email"
+                                    dir="ltr"
                                     type="email"
                                     name="email"
                                     placeholder="you@example.com"
@@ -860,7 +875,7 @@
                             </div>
 
                             <div class="appointments-form-field" id="appointments-form-field-4">
-                                <label class="appointments-label" id="appointments-label-service" for="appointments-select-service">
+                                <label class="appointments-label" id="appointments-label-service" for="appointments-select-service" data-i18n="appointments-label-service">
                                     Type of service
                                 </label>
                                 <select
@@ -869,32 +884,32 @@
                                     name="service"
                                     required
                                 >
-                                    <option class="appointments-option" id="appointments-option-placeholder" value="" disabled selected hidden>
+                                    <option class="appointments-option" id="appointments-option-placeholder" value="" disabled selected hidden data-i18n="appointments-option-placeholder">
                                         Select a service
                                     </option>
-                                    <option class="appointments-option" id="appointments-option-1" value="sports-injury">
+                                    <option class="appointments-option" id="appointments-option-1" value="sports-injury" data-i18n="service.sports-injury">
                                         Sports injury rehabilitation
                                     </option>
-                                    <option class="appointments-option" id="appointments-option-2" value="post-surgical">
+                                    <option class="appointments-option" id="appointments-option-2" value="post-surgical" data-i18n="service.post-surgical">
                                         Post-surgical rehabilitation
                                     </option>
-                                    <option class="appointments-option" id="appointments-option-3" value="back-neck-pain">
+                                    <option class="appointments-option" id="appointments-option-3" value="back-neck-pain" data-i18n="service.back-neck-pain">
                                         Back &amp; neck pain
                                     </option>
-                                    <option class="appointments-option" id="appointments-option-4" value="joint-muscle">
+                                    <option class="appointments-option" id="appointments-option-4" value="joint-muscle" data-i18n="service.joint-muscle">
                                         Joint &amp; muscle rehabilitation
                                     </option>
-                                    <option class="appointments-option" id="appointments-option-5" value="posture-movement">
+                                    <option class="appointments-option" id="appointments-option-5" value="posture-movement" data-i18n="service.posture-movement">
                                         Posture &amp; movement correction
                                     </option>
-                                    <option class="appointments-option" id="appointments-option-6" value="performance-prevention">
+                                    <option class="appointments-option" id="appointments-option-6" value="performance-prevention" data-i18n="service.performance-prevention">
                                         Performance &amp; injury prevention
                                     </option>
                                 </select>
                             </div>
 
                             <div class="appointments-form-field" id="appointments-form-field-5">
-                                <label class="appointments-label" id="appointments-label-date" for="appointments-input-date">
+                                <label class="appointments-label" id="appointments-label-date" for="appointments-input-date" data-i18n="appointments-label-date">
                                     Preferred appointment date
                                 </label>
                                 <input
@@ -907,19 +922,21 @@
                             </div>
 
                             <div class="appointments-form-field" id="appointments-form-field-6">
-                                <label class="appointments-label" id="appointments-label-message" for="appointments-input-message">
+                                <label class="appointments-label" id="appointments-label-message" for="appointments-input-message" data-i18n="appointments-label-message">
                                     Additional information
                                 </label>
                                 <input
                                     class="appointments-input"
                                     id="appointments-input-message"
+                                    dir="auto"
                                     type="text"
                                     name="message"
                                     placeholder="Optional message"
+                                    data-i18n-placeholder="appointments-input-message.placeholder"
                                 >
-                            </div>
+                                </div>
 
-                            <button class="appointments-submit-btn" id="appointments-submit-btn" type="submit">
+                            <button class="appointments-submit-btn" id="appointments-submit-btn" type="submit" data-i18n="appointments-submit-btn">
                                 BOOK YOUR SESSION   ↗
                             </button>
 
@@ -932,10 +949,10 @@
 
             <section class="good-to-know" id="good-to-know">
                 <div class="good-to-know-header" id="good-to-know-header">
-                    <p class="good-to-know-eyebrow" id="good-to-know-eyebrow">
+                    <p class="good-to-know-eyebrow" id="good-to-know-eyebrow" data-i18n="good-to-know-eyebrow">
                         09 / GOOD TO KNOW
                     </p>
-                    <h2 class="good-to-know-title" id="good-to-know-title">
+                    <h2 class="good-to-know-title" id="good-to-know-title" data-i18n="good-to-know-title">
                         QUESTIONS BEFORE YOUR FIRST MOVE?
                     </h2>
                 </div>
@@ -950,7 +967,7 @@
                                 aria-expanded="true"
                                 aria-controls="good-to-know-answer-container-1"
                             >
-                                <span class="good-to-know-question-text" id="good-to-know-question-text-1">
+                                <span class="good-to-know-question-text" id="good-to-know-question-text-1" data-i18n="good-to-know-question-text-1">
                                     What should I expect during my first session?
                                 </span>
                                 <span class="good-to-know-icon" id="good-to-know-icon-1" aria-hidden="true">
@@ -964,7 +981,7 @@
                             role="region"
                             aria-labelledby="good-to-know-button-1"
                         >
-                            <p class="good-to-know-answer" id="good-to-know-answer-1">
+                            <p class="good-to-know-answer" id="good-to-know-answer-1" data-i18n="good-to-know-answer-1">
                                 We discuss your health history and goals, assess relevant movements and agree on the first steps of your plan.
                             </p>
                         </div>
@@ -979,7 +996,7 @@
                                 aria-expanded="false"
                                 aria-controls="good-to-know-answer-container-2"
                             >
-                                <span class="good-to-know-question-text" id="good-to-know-question-text-2">
+                                <span class="good-to-know-question-text" id="good-to-know-question-text-2" data-i18n="good-to-know-question-text-2">
                                     Do I need a doctor’s referral?
                                 </span>
                                 <span class="good-to-know-icon" id="good-to-know-icon-2" aria-hidden="true">
@@ -994,7 +1011,7 @@
                             aria-labelledby="good-to-know-button-2"
                             hidden
                         >
-                            <p class="good-to-know-answer" id="good-to-know-answer-2">
+                            <p class="good-to-know-answer" id="good-to-know-answer-2" data-i18n="good-to-know-answer-2">
                                 A referral is not required for most appointments. If you are recovering from surgery or have recent imaging or medical notes, bringing them along helps us coordinate your care.
                             </p>
                         </div>
@@ -1009,7 +1026,7 @@
                                 aria-expanded="false"
                                 aria-controls="good-to-know-answer-container-3"
                             >
-                                <span class="good-to-know-question-text" id="good-to-know-question-text-3">
+                                <span class="good-to-know-question-text" id="good-to-know-question-text-3" data-i18n="good-to-know-question-text-3">
                                     How long does a rehabilitation session take?
                                 </span>
                                 <span class="good-to-know-icon" id="good-to-know-icon-3" aria-hidden="true">
@@ -1024,7 +1041,7 @@
                             aria-labelledby="good-to-know-button-3"
                             hidden
                         >
-                            <p class="good-to-know-answer" id="good-to-know-answer-3">
+                            <p class="good-to-know-answer" id="good-to-know-answer-3" data-i18n="good-to-know-answer-3">
                                 Sessions typically last 45 to 60 minutes, giving us time to review how you are feeling, practise movements together and adjust your program.
                             </p>
                         </div>
@@ -1039,7 +1056,7 @@
                                 aria-expanded="false"
                                 aria-controls="good-to-know-answer-container-4"
                             >
-                                <span class="good-to-know-question-text" id="good-to-know-question-text-4">
+                                <span class="good-to-know-question-text" id="good-to-know-question-text-4" data-i18n="good-to-know-question-text-4">
                                     Can I attend physiotherapy for sports injuries?
                                 </span>
                                 <span class="good-to-know-icon" id="good-to-know-icon-4" aria-hidden="true">
@@ -1054,7 +1071,7 @@
                             aria-labelledby="good-to-know-button-4"
                             hidden
                         >
-                            <p class="good-to-know-answer" id="good-to-know-answer-4">
+                            <p class="good-to-know-answer" id="good-to-know-answer-4" data-i18n="good-to-know-answer-4">
                                 Yes. We work with recreational and competitive athletes on sports injury rehabilitation, progressive return-to-play drills and injury prevention.
                             </p>
                         </div>
@@ -1069,7 +1086,7 @@
                                 aria-expanded="false"
                                 aria-controls="good-to-know-answer-container-5"
                             >
-                                <span class="good-to-know-question-text" id="good-to-know-question-text-5">
+                                <span class="good-to-know-question-text" id="good-to-know-question-text-5" data-i18n="good-to-know-question-text-5">
                                     Do you offer post-surgical rehabilitation?
                                 </span>
                                 <span class="good-to-know-icon" id="good-to-know-icon-5" aria-hidden="true">
@@ -1084,7 +1101,7 @@
                             aria-labelledby="good-to-know-button-5"
                             hidden
                         >
-                            <p class="good-to-know-answer" id="good-to-know-answer-5">
+                            <p class="good-to-know-answer" id="good-to-know-answer-5" data-i18n="good-to-know-answer-5">
                                 Yes. We provide structured post-surgical rehabilitation shaped around your procedure, goals and your surgical team’s guidance.
                             </p>
                         </div>
@@ -1099,7 +1116,7 @@
                                 aria-expanded="false"
                                 aria-controls="good-to-know-answer-container-6"
                             >
-                                <span class="good-to-know-question-text" id="good-to-know-question-text-6">
+                                <span class="good-to-know-question-text" id="good-to-know-question-text-6" data-i18n="good-to-know-question-text-6">
                                     What should I wear during my session?
                                 </span>
                                 <span class="good-to-know-icon" id="good-to-know-icon-6" aria-hidden="true">
@@ -1114,7 +1131,7 @@
                             aria-labelledby="good-to-know-button-6"
                             hidden
                         >
-                            <p class="good-to-know-answer" id="good-to-know-answer-6">
+                            <p class="good-to-know-answer" id="good-to-know-answer-6" data-i18n="good-to-know-answer-6">
                                 Wear comfortable, loose-fitting or athletic clothing and supportive footwear that let you move freely during assessment and exercise.
                             </p>
                         </div>
@@ -1129,7 +1146,7 @@
                                 aria-expanded="false"
                                 aria-controls="good-to-know-answer-container-7"
                             >
-                                <span class="good-to-know-question-text" id="good-to-know-question-text-7">
+                                <span class="good-to-know-question-text" id="good-to-know-question-text-7" data-i18n="good-to-know-question-text-7">
                                     Where is MOTION located?
                                 </span>
                                 <span class="good-to-know-icon" id="good-to-know-icon-7" aria-hidden="true">
@@ -1144,7 +1161,7 @@
                             aria-labelledby="good-to-know-button-7"
                             hidden
                         >
-                            <p class="good-to-know-answer" id="good-to-know-answer-7">
+                            <p class="good-to-know-answer" id="good-to-know-answer-7" data-i18n="good-to-know-answer-7">
                                 MOTION is located in Fifth Settlement, New Cairo, Cairo. Clinic hours are Saturday through Thursday, 09:00–20:00.
                             </p>
                         </div>
@@ -1155,38 +1172,38 @@
             <section class="location-and-contact" id="location-and-contact">
                 <div class="location-and-contact-container" id="location-and-contact-container">
                     <div class="location-and-contact-text" id="location-and-contact-text">
-                        <p class="location-and-contact-eyebrow" id="location-and-contact-eyebrow">
+                        <p class="location-and-contact-eyebrow" id="location-and-contact-eyebrow" data-i18n="location-and-contact-eyebrow">
                             LOCATION &amp; CONTACT
                         </p>
-                        <h2 class="location-and-contact-title" id="location-and-contact-title">
+                        <h2 class="location-and-contact-title" id="location-and-contact-title" data-i18n="location-and-contact-title">
                             FIND MOTION.
                         </h2>
-                        <h3 class="location-and-contact-city" id="location-and-contact-city">
+                        <h3 class="location-and-contact-city" id="location-and-contact-city" data-i18n="location-and-contact-city">
                             New Cairo, Cairo, Egypt
                         </h3>
                         <p class="location-and-contact-hours" id="location-and-contact-hours">
-                            Saturday–Thursday   /   09:00–20:00<br>
-                            Friday   /   Closed
+                            <span data-i18n="location-and-contact-hours.line1">Saturday–Thursday   /   09:00–20:00</span><br>
+                            <span data-i18n="location-and-contact-hours.line2">Friday   /   Closed</span>
                         </p>
-                        <p class="location-and-contact-details" id="location-and-contact-details">
+                        <p class="location-and-contact-details" dir="ltr" id="location-and-contact-details">
                             +201 XXX XXX XXX<br>
                             hello@motion.example
                         </p>
                         <div class="location-and-contact-actions" id="location-and-contact-actions">
-                            <a class="location-and-contact-whatsapp" id="location-and-contact-whatsapp" href="#appointments">
+                            <a class="location-and-contact-whatsapp" id="location-and-contact-whatsapp" href="#appointments" data-i18n="appointments-whatsapp-link">
                                 WHATSAPP   ↗
                             </a>
-                            <a class="location-and-contact-directions" id="location-and-contact-directions" href="#location-and-contact-map">
+                            <a class="location-and-contact-directions" id="location-and-contact-directions" href="#location-and-contact-map" data-i18n="location-and-contact-directions">
                                 GET DIRECTIONS   ↗
                             </a>
                         </div>
-                        <p class="location-and-contact-note" id="location-and-contact-note">
+                        <p class="location-and-contact-note" id="location-and-contact-note" data-i18n="location-and-contact-note">
                             On-site visitor parking &amp; step-free elevator access available.
                         </p>
                     </div>
 
                     <div class="location-and-contact-image" id="location-and-contact-image">
-                        <img class="location-and-contact-map" id="location-and-contact-map" src="assets/icons/New Cairo.svg" alt="Area map of MOTION Clinic in Fifth Settlement, New Cairo">
+                        <img class="location-and-contact-map" id="location-and-contact-map" src="assets/icons/New Cairo.svg" data-localized-src data-src-en="assets/icons/New Cairo.svg" data-src-ar="assets/icons/New Cairo.ar.svg" alt="Area map of MOTION Clinic in Fifth Settlement, New Cairo" data-i18n-alt="location-and-contact-map.alt">
                     </div>
                 </div>
             </section>
@@ -1199,7 +1216,7 @@
                     <a class="footer-logo-link" id="footer-logo-link" href="#hero">
                         <img class="footer-logo-img" id="footer-logo-img" src="assets/logo/MOTION 2.svg" alt="MOTION">
                     </a>
-                    <h2 class="footer-tagline" id="footer-tagline">
+                    <h2 class="footer-tagline" id="footer-tagline" data-i18n="footer-tagline">
                         MOVE BETTER. LIVE FULLY.
                     </h2>
                 </div>
@@ -1210,47 +1227,47 @@
                             MOTION
                         </p>
                         <ul class="footer-motion-list" id="footer-motion-list">
-                            <li class="footer-motion-item" id="footer-motion-item-1">
+                            <li class="footer-motion-item" id="footer-motion-item-1" data-i18n="footer-motion-item-1">
                                 Movement &amp; Recovery Clinic
                             </li>
-                            <li class="footer-motion-item" id="footer-motion-item-2">
+                            <li class="footer-motion-item" id="footer-motion-item-2" data-i18n="footer-motion-item-2">
                                 Physiotherapy and sports rehabilitation in New Cairo.
                             </li>
                         </ul>
                     </div>
 
                     <div class="footer-column-explore" id="footer-column-explore">
-                        <p class="footer-column-heading" id="footer-column-heading-explore">
+                        <p class="footer-column-heading" id="footer-column-heading-explore" data-i18n="footer-column-heading-explore">
                             EXPLORE
                         </p>
                         <ul class="footer-explore-list" id="footer-explore-list">
                             <li class="footer-explore-item" id="footer-explore-item-1">
-                                <a class="footer-explore-link" id="footer-explore-link-1" href="#hero">
+                                <a class="footer-explore-link" id="footer-explore-link-1" href="#hero" data-i18n="navigation.home">
                                     Home
                                 </a>
                             </li>
                             <li class="footer-explore-item" id="footer-explore-item-2">
-                                <a class="footer-explore-link" id="footer-explore-link-2" href="#the-difference">
+                                <a class="footer-explore-link" id="footer-explore-link-2" href="#the-difference" data-i18n="navigation.about">
                                     About
                                 </a>
                             </li>
                             <li class="footer-explore-item" id="footer-explore-item-3">
-                                <a class="footer-explore-link" id="footer-explore-link-3" href="#what-we-do">
+                                <a class="footer-explore-link" id="footer-explore-link-3" href="#what-we-do" data-i18n="navigation.services">
                                     Services
                                 </a>
                             </li>
                             <li class="footer-explore-item" id="footer-explore-item-4">
-                                <a class="footer-explore-link" id="footer-explore-link-4" href="#approach">
+                                <a class="footer-explore-link" id="footer-explore-link-4" href="#approach" data-i18n="footer-explore-link-4">
                                     Our approach
                                 </a>
                             </li>
                             <li class="footer-explore-item" id="footer-explore-item-5">
-                                <a class="footer-explore-link" id="footer-explore-link-5" href="#team">
+                                <a class="footer-explore-link" id="footer-explore-link-5" href="#team" data-i18n="footer-explore-link-5">
                                     The team
                                 </a>
                             </li>
                             <li class="footer-explore-item" id="footer-explore-item-6">
-                                <a class="footer-explore-link" id="footer-explore-link-6" href="#location-and-contact">
+                                <a class="footer-explore-link" id="footer-explore-link-6" href="#location-and-contact" data-i18n="navigation.contact">
                                     Contact
                                 </a>
                             </li>
@@ -1258,37 +1275,37 @@
                     </div>
 
                     <div class="footer-column-services" id="footer-column-services">
-                        <p class="footer-column-heading" id="footer-column-heading-services">
+                        <p class="footer-column-heading" id="footer-column-heading-services" data-i18n="footer-column-heading-services">
                             SERVICES
                         </p>
                         <ul class="footer-services-list" id="footer-services-list">
                             <li class="footer-services-item" id="footer-services-item-1">
-                                <a class="footer-services-link" id="footer-services-link-1" href="#what-we-do-card-1">
+                                <a class="footer-services-link" id="footer-services-link-1" href="#what-we-do-card-1" data-i18n="service.sports-injury">
                                     Sports injury rehabilitation
                                 </a>
                             </li>
                             <li class="footer-services-item" id="footer-services-item-2">
-                                <a class="footer-services-link" id="footer-services-link-2" href="#what-we-do-card-2">
+                                <a class="footer-services-link" id="footer-services-link-2" href="#what-we-do-card-2" data-i18n="service.post-surgical">
                                     Post-surgical rehabilitation
                                 </a>
                             </li>
                             <li class="footer-services-item" id="footer-services-item-3">
-                                <a class="footer-services-link" id="footer-services-link-3" href="#what-we-do-card-3">
+                                <a class="footer-services-link" id="footer-services-link-3" href="#what-we-do-card-3" data-i18n="service.back-neck-pain">
                                     Back &amp; neck pain
                                 </a>
                             </li>
                             <li class="footer-services-item" id="footer-services-item-4">
-                                <a class="footer-services-link" id="footer-services-link-4" href="#what-we-do-card-4">
+                                <a class="footer-services-link" id="footer-services-link-4" href="#what-we-do-card-4" data-i18n="service.joint-muscle">
                                     Joint &amp; muscle rehabilitation
                                 </a>
                             </li>
                             <li class="footer-services-item" id="footer-services-item-5">
-                                <a class="footer-services-link" id="footer-services-link-5" href="#what-we-do-card-5">
+                                <a class="footer-services-link" id="footer-services-link-5" href="#what-we-do-card-5" data-i18n="service.posture-movement">
                                     Posture &amp; movement correction
                                 </a>
                             </li>
                             <li class="footer-services-item" id="footer-services-item-6">
-                                <a class="footer-services-link" id="footer-services-link-6" href="#what-we-do-card-6">
+                                <a class="footer-services-link" id="footer-services-link-6" href="#what-we-do-card-6" data-i18n="service.performance-prevention">
                                     Performance &amp; injury prevention
                                 </a>
                             </li>
@@ -1296,7 +1313,7 @@
                     </div>
 
                     <div class="footer-column-contact" id="footer-column-contact">
-                        <p class="footer-column-heading" id="footer-column-heading-contact">
+                        <p class="footer-column-heading" id="footer-column-heading-contact" data-i18n="footer-column-heading-contact">
                             CONTACT
                         </p>
                         <ul class="footer-contact-list" id="footer-contact-list">
@@ -1306,15 +1323,15 @@
                                 </a>
                             </li>
                             <li class="footer-contact-item" id="footer-contact-item-2">
-                                <span class="footer-contact-phone" id="footer-contact-phone">
+                                <span class="footer-contact-phone" dir="ltr" id="footer-contact-phone">
                                     +201 XXX XXX XXX
                                 </span>
                             </li>
                             <li class="footer-contact-item footer-contact-socials" id="footer-contact-item-3">
-                                <a class="footer-social-link" id="footer-social-link-1" href="#site-footer">
+                                <a class="footer-social-link" id="footer-social-link-1" href="#site-footer" data-i18n="footer-social-link-1">
                                     Instagram  ↗
                                 </a>
-                                <a class="footer-social-link" id="footer-social-link-2" href="#site-footer">
+                                <a class="footer-social-link" id="footer-social-link-2" href="#site-footer" data-i18n="footer-social-link-2">
                                     LinkedIn  ↗
                                 </a>
                             </li>
@@ -1327,7 +1344,7 @@
 
             <div class="footer-bottom-content" id="footer-bottom-content">
                 <div class="footer-bottom-rights" id="footer-bottom-rights">
-                    <p class="footer-copyright" id="footer-copyright">
+                    <p class="footer-copyright" id="footer-copyright" data-i18n="footer-copyright">
                         © 2026 MOTION   /   Movement &amp; Recovery Clinic • New Cairo
                     </p>
                 </div>
@@ -1335,12 +1352,12 @@
                 <div class="footer-legal-links" id="footer-legal-links">
                     <ul class="footer-legal-list" id="footer-legal-list">
                         <li class="footer-legal-item" id="footer-legal-item-1">
-                            <a class="footer-legal-link" id="footer-legal-link-privacy" href="#privacy" data-detail="privacy">
+                            <a class="footer-legal-link" id="footer-legal-link-privacy" href="#privacy" data-detail="privacy" data-i18n="footer-legal-link-privacy">
                                 Privacy policy
                             </a>
                         </li>
                         <li class="footer-legal-item" id="footer-legal-item-2">
-                            <a class="footer-legal-link" id="footer-legal-link-terms" href="#terms" data-detail="terms">
+                            <a class="footer-legal-link" id="footer-legal-link-terms" href="#terms" data-detail="terms" data-i18n="footer-legal-link-terms">
                                 Terms and conditions
                             </a>
                         </li>
@@ -1358,7 +1375,7 @@
                 <div class="detail-dialog-body" id="detail-dialog-body">
                 </div>
                 <button class="detail-dialog-close" id="detail-dialog-close" type="button">
-                    <span class="detail-dialog-close-label" id="detail-dialog-close-label">
+                    <span class="detail-dialog-close-label" id="detail-dialog-close-label" data-i18n="detail-dialog-close-label">
                         Close
                     </span>
                     <span class="detail-dialog-close-icon" id="detail-dialog-close-icon" aria-hidden="true">

@@ -1,0 +1,22 @@
+<svg xml:lang="ar" width="640" height="300" viewBox="0 0 640 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2_959)">
+<rect width="640" height="300" fill="#F2F0E9"/>
+<rect opacity="0.45" x="-60" y="25" width="1024" height="8" transform="rotate(19 -60 25)" fill="#92999A"/>
+<rect opacity="0.45" x="-60" y="61" width="1024" height="2" transform="rotate(-18 -60 61)" fill="#92999A"/>
+<rect opacity="0.45" x="-60" y="97" width="1024" height="2" transform="rotate(19 -60 97)" fill="#92999A"/>
+<rect opacity="0.45" x="-60" y="133" width="1024" height="8" transform="rotate(-18 -60 133)" fill="#92999A"/>
+<rect opacity="0.45" x="-60" y="169" width="1024" height="2" transform="rotate(19 -60 169)" fill="#92999A"/>
+<rect opacity="0.45" x="-60" y="205" width="1024" height="2" transform="rotate(-18 -60 205)" fill="#92999A"/>
+<rect opacity="0.45" x="-60" y="241" width="1024" height="8" transform="rotate(19 -60 241)" fill="#92999A"/>
+<rect opacity="0.45" x="-60" y="277" width="1024" height="2" transform="rotate(-18 -60 277)" fill="#92999A"/>
+<rect width="148" height="39" transform="translate(246 116)" fill="#D7FF43"/>
+<circle cx="378" cy="135.5" r="4.5" fill="#171A1F"/>
+<text x="316" y="140" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="14" font-weight="bold" fill="#171A1F">القاهرة الجديدة</text>
+<text x="80" y="217" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="12" fill="#171A1F">خريطة توضيحية للمنطقة</text>
+</g>
+<defs>
+<clipPath id="clip0_2_959">
+<rect width="640" height="300" fill="white"/>
+</clipPath>
+</defs>
+</svg>

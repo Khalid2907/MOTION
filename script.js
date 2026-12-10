@@ -162,97 +162,6 @@ document.addEventListener("DOMContentLoaded", () => {
     /* ======================================================================
        4. DETAIL DIALOG (SERVICES, CLINICAL TEAM & LEGAL)
        ====================================================================== */
-    const detailContentMap = {
-        "sports-injury": {
-            eyebrow: "01 / REHABILITATION",
-            title: "SPORTS INJURY REHABILITATION",
-            paragraphs: [
-                "Whether you are managing an acute sprain, muscle strain or tendinopathy, we start by assessing how your body handles load and sport-specific movement.",
-                "Your program progresses from early symptom control and foundational strength into deceleration, agility and return-to-play drills tailored to your court, pitch or track demands.",
-            ],
-        },
-        "post-surgical": {
-            eyebrow: "02 / REHABILITATION",
-            title: "POST-SURGICAL REHABILITATION",
-            paragraphs: [
-                "Recovering from ACL reconstruction, meniscus repair, shoulder stabilization or joint replacement requires clear milestones and steady progression.",
-                "We follow your surgical team’s protocol while adapting exercises to the practical movements you need at home, at work and in future activity.",
-            ],
-        },
-        "back-neck-pain": {
-            eyebrow: "03 / REHABILITATION",
-            title: "BACK & NECK PAIN",
-            paragraphs: [
-                "Spinal stiffness and persistent back or neck discomfort often respond best to graded movement, ergonomic adjustments and targeted strength work.",
-                "Together we identify aggravating patterns in your workday or training week and build simple routines that restore comfort and confidence.",
-            ],
-        },
-        "joint-muscle": {
-            eyebrow: "04 / REHABILITATION",
-            title: "JOINT & MUSCLE REHABILITATION",
-            paragraphs: [
-                "Focused care for shoulder, hip, knee, ankle and muscular limitations affecting your everyday routines.",
-                "Sessions combine hands-on mobility work with progressive resistance training so improvements carry directly into lifting, walking and climbing stairs.",
-            ],
-        },
-        "posture-movement": {
-            eyebrow: "05 / REHABILITATION",
-            title: "POSTURE & MOVEMENT CORRECTION",
-            paragraphs: [
-                "We observe how you sit, stand, reach and lift to uncover habits that overload certain joints or leave you fatigued by the end of the day.",
-                "You leave with practical movement cues and a concise exercise routine designed to fit naturally into your schedule.",
-            ],
-        },
-        "performance-prevention": {
-            eyebrow: "06 / REHABILITATION",
-            title: "PERFORMANCE & INJURY PREVENTION",
-            paragraphs: [
-                "Designed for active individuals looking to build resilience before increasing training volume or returning to competition.",
-                "We screen single-leg control, mobility symmetry and force capacity to address weak links before they interrupt your training.",
-            ],
-        },
-        "dr-adam-hassan": {
-            eyebrow: "01 / CLINICAL TEAM • SPORTS PHYSIOTHERAPIST",
-            title: "DR. ADAM HASSAN",
-            paragraphs: [
-                "Adam specializes in lower-limb sports injuries, tendon loading programs and return-to-court testing for basketball, football and racket-sport athletes.",
-                "MSc in Sports Physiotherapy (Cairo University) and certified strength & conditioning specialist with 9+ years supporting competitive and recreational athletes. Consultations: Saturday, Monday, Tuesday and Thursday.",
-            ],
-        },
-        "dr-lina-adel": {
-            eyebrow: "02 / CLINICAL TEAM • MUSCULOSKELETAL PHYSIOTHERAPIST",
-            title: "DR. LINA ADEL",
-            paragraphs: [
-                "Lina focuses on spinal mobility, desk-related neck and shoulder pain, and sustainable movement routines that fit busy professional schedules.",
-                "Doctor of Physical Therapy (DPT) specializing in cervical-thoracic mechanics, workplace ergonomics and chronic spine rehabilitation. Consultations: Sunday through Thursday.",
-            ],
-        },
-        "dr-omar-nabil": {
-            eyebrow: "03 / CLINICAL TEAM • REHABILITATION SPECIALIST",
-            title: "DR. OMAR NABIL",
-            paragraphs: [
-                "Omar guides patients through structured post-orthopedic surgical recovery, helping rebuild gait confidence, joint range and everyday strength.",
-                "Senior Orthopedic Rehabilitation Specialist with 11+ years coordinating ACL, meniscus, rotator cuff and joint-replacement recoveries alongside surgical teams. Consultations: Saturday through Wednesday.",
-            ],
-        },
-        privacy: {
-            eyebrow: "LEGAL / MOTION CLINIC",
-            title: "PRIVACY POLICY",
-            paragraphs: [
-                "MOTION Movement & Recovery Clinic collects only the contact details and appointment preferences you submit to schedule and coordinate your physiotherapy sessions.",
-                "Patient records and intake notes are kept strictly confidential and are never shared with third parties without your explicit written consent. For inquiries, contact hello@motion.example.",
-            ],
-        },
-        terms: {
-            eyebrow: "LEGAL / MOTION CLINIC",
-            title: "TERMS AND CONDITIONS",
-            paragraphs: [
-                "Appointments are confirmed by phone or WhatsApp within 24 hours of submission. If you need to reschedule or cancel a session, please notify our New Cairo reception desk at least 24 hours in advance.",
-                "Please arrive 10 minutes before your first assessment wearing comfortable movement attire and bring any relevant medical imaging or surgical notes.",
-            ],
-        },
-    };
-
     const detailDialog = document.getElementById("detail-dialog");
     const detailEyebrow = document.getElementById("detail-dialog-eyebrow");
     const detailTitle = document.getElementById("detail-dialog-title");
@@ -279,28 +188,31 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     const openDetailDialog = (detailKey, triggerEl) => {
-        const entry = detailContentMap[detailKey];
-        if (!detailDialog || !entry) {
+        const prefix = `dialog.${detailKey}.`;
+        if (!detailDialog || !MotionI18n.translate(prefix + "title")) {
             return;
         }
 
         lastFocusedTrigger = triggerEl || null;
 
         if (detailEyebrow) {
-            detailEyebrow.textContent = entry.eyebrow;
+            detailEyebrow.dataset.i18n = prefix + "eyebrow";
+            MotionI18n.render(detailEyebrow);
         }
 
         if (detailTitle) {
-            detailTitle.textContent = entry.title;
+            detailTitle.dataset.i18n = prefix + "title";
+            MotionI18n.render(detailTitle);
         }
 
         if (detailBody) {
             detailBody.replaceChildren();
-            entry.paragraphs.forEach((text) => {
+            for (let i = 1; MotionI18n.translate(prefix + "paragraph" + i); i++) {
                 const paragraph = document.createElement("p");
-                paragraph.textContent = text;
+                paragraph.dataset.i18n = prefix + "paragraph" + i;
+                MotionI18n.render(paragraph);
                 detailBody.appendChild(paragraph);
-            });
+            }
         }
 
         if (typeof detailDialog.showModal === "function") {
@@ -381,8 +293,12 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         if (field === phoneInput) {
-            const digitsOnly = value.replace(/\D/g, "");
-            return digitsOnly.length >= 8 && /^[+\d\s()-]+$/.test(value);
+            const normalized = value.replace(/[٠-٩۰-۹]/g, digit => {
+                const zero = digit >= "۰" ? "۰" : "٠";
+                return String(digit.charCodeAt(0) - zero.charCodeAt(0));
+            });
+            const digitsOnly = normalized.replace(/\D/g, "");
+            return digitsOnly.length >= 8 && /^[+\d\s()-]+$/.test(normalized);
         }
 
         if (field === emailInput) {
@@ -416,6 +332,22 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+    let confirmation = null;
+
+    function renderConfirmation() {
+        if (!formStatus || !confirmation) return;
+        const { name, serviceKey, date } = confirmation;
+        const formattedDate = new Intl.DateTimeFormat(document.documentElement.lang, {
+            dateStyle: "long",
+        }).format(new Date(date + "T12:00:00"));
+        formStatus.textContent = MotionI18n.translate("form.success", {
+            name: `\u2068${name}\u2069`,
+            service: MotionI18n.translate(serviceKey),
+            date: formattedDate,
+        });
+    }
+    document.addEventListener("motion:languagechange", renderConfirmation);
+
     if (appointmentsForm) {
         appointmentsForm.addEventListener("submit", (event) => {
             event.preventDefault();
@@ -435,24 +367,24 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (formStatus) {
                     formStatus.hidden = false;
                     formStatus.classList.add("is-error");
-                    formStatus.textContent =
-                        "Please complete all highlighted fields with valid contact details and an upcoming date.";
+                    confirmation = null;
+                    formStatus.dataset.i18n = "form.error";
+                    MotionI18n.render(formStatus);
                 }
                 firstInvalidField.focus();
                 return;
             }
 
-            const selectedOption =
-                serviceSelect && serviceSelect.selectedIndex >= 0
-                    ? serviceSelect.options[serviceSelect.selectedIndex].text.trim()
-                    : "physiotherapy";
-            const clientName = nameInput ? nameInput.value.trim() : "";
-            const preferredDate = dateInput ? dateInput.value : "";
-
             if (formStatus) {
                 formStatus.hidden = false;
                 formStatus.classList.remove("is-error");
-                formStatus.textContent = `Thank you, ${clientName}. Your request for ${selectedOption} on ${preferredDate} has been received — our New Cairo reception team will confirm your session time within 24 hours.`;
+                delete formStatus.dataset.i18n;
+                confirmation = {
+                    name: nameInput.value.trim(),
+                    serviceKey: serviceSelect.selectedOptions[0].dataset.i18n,
+                    date: dateInput.value,
+                };
+                renderConfirmation();
             }
 
             appointmentsForm.reset();

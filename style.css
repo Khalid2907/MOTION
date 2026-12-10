@@ -1,3 +1,11 @@
+@font-face {
+    font-family: 'Cairo';
+    src: url('assets/fonts/cairo/cairo-arabic.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 200 1000;
+    font-display: swap;
+}
+
 :root {
 
     /* Colors */
@@ -180,8 +188,7 @@ button {
     gap: 1rem;
     position: absolute;
     top: 100%;
-    left: clamp(1.5rem, 4.44vw, 4rem);
-    right: clamp(1.5rem, 4.44vw, 4rem);
+    inset-inline: clamp(1.5rem, 4.44vw, 4rem);
     z-index: 30;
     padding: 1.5rem;
     background-color: var(--color-dark-charcoal);
@@ -1749,7 +1756,7 @@ button {
 
     appearance: none;
     -webkit-appearance: none;
-    padding-right: 1.75rem;
+    padding-inline-end: 1.75rem;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M6 2V10M6 10L2.75 6.75M6 10L9.25 6.75' stroke='%2392999A' stroke-width='1.35' stroke-linecap='square'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 0.25rem center;
@@ -1928,7 +1935,7 @@ button {
     justify-content: space-between;
     align-items: center;
     gap: 1.5rem;
-    text-align: left;
+    text-align: start;
     color: var(--color-dark-charcoal);
 
 }
@@ -2480,8 +2487,7 @@ button {
 
     .nav-links.is-open {
 
-        left: 2.5rem;
-        right: 2.5rem;
+        inset-inline: 2.5rem;
 
     }
 
@@ -2742,8 +2748,7 @@ button {
 
     .nav-links.is-open {
 
-        left: 1.5rem;
-        right: 1.5rem;
+        inset-inline: 1.5rem;
 
     }
 
@@ -2944,4 +2949,127 @@ button {
 
     }
 
+}
+
+/* Language control and script-specific typography */
+.language-pending body {
+    visibility: hidden;
+    animation: reveal-language 0s 2s forwards;
+}
+
+@keyframes reveal-language {
+    to { visibility: visible; }
+}
+
+.language-switch:not([hidden]) {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: stretch;
+    padding: 3px;
+    border: 1px solid #484d50;
+    background: #202429;
+    border-radius: 4px;
+}
+
+.language-switch button {
+    position: relative;
+    min-inline-size: 2.5rem;
+    min-block-size: 2.25rem;
+    border-radius: 2px;
+    font: 600 1rem/1 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    letter-spacing: 0.05em;
+    color: #c2c7c6;
+    transition: color 160ms ease, background-color 160ms ease;
+}
+
+.language-switch button::after {
+    content: "";
+    position: absolute;
+    inset-inline: 30%;
+    inset-block-end: 4px;
+    height: 2px;
+    background: currentColor;
+    transform: scaleX(0);
+    transition: transform 160ms ease;
+}
+
+@media (hover: hover) {
+    .language-switch button:hover {
+        background: #30353a;
+        color: var(--color-white);
+    }
+}
+
+.language-switch button[aria-pressed="true"] {
+    background: #333a31;
+    color: var(--color-lime-green);
+}
+
+.language-switch button[aria-pressed="true"]::after {
+    transform: scaleX(1);
+}
+
+.language-switch button:focus-visible {
+    outline: 2px solid var(--color-white);
+    outline-offset: 1px;
+    z-index: 1;
+}
+
+@media (pointer: coarse) {
+    .language-switch button {
+        min-block-size: 44px;
+        min-inline-size: 44px;
+    }
+}
+
+html:lang(ar) {
+    --font-primary: 'Cairo', 'Inter', Tahoma, sans-serif;
+    --font-secondary: 'Cairo', 'Barlow Condensed', Tahoma, sans-serif;
+}
+
+html:lang(ar) :is(h1, h2, h3, .footer-tagline) {
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+html:lang(ar) [data-i18n] {
+    letter-spacing: normal;
+}
+
+html:lang(ar) :is(.hero-subtitle, .approach-lead, .detail-dialog-body p, .good-to-know-answer) {
+    line-height: 1.75;
+}
+
+html:lang(ar) :is(.nav-link, .nav-btn, .hero-btn, .nav-menu-toggle) {
+    font-size: 0.8125rem;
+}
+
+html:lang(ar) .hero-title {
+    font-size: clamp(2.875rem, 6vw, 5.25rem);
+}
+
+[dir="rtl"] .appointments-select {
+    background-position: left 0.25rem center;
+}
+
+[dir="rtl"] :is(.appointments-phone, .location-and-contact-details) {
+    text-align: end;
+}
+
+@media (max-width: 640px) {
+    .navbar { gap: 0.5rem; }
+    .nav-logo { margin-inline-end: auto; }
+    .hero-content { grid-template-columns: minmax(0, 1fr); }
+    .hero-text-container { min-inline-size: 0; }
+}
+
+@media (max-width: 374px) {
+    .nav-logo-img { width: 5.75rem; }
+    .hero-title:lang(en) { font-size: 13vw; }
+    .real-connections-title:lang(en) { font-size: 11vw; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .language-switch button,
+    .language-switch button::after { transition: none; }
 }
